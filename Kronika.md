@@ -393,7 +393,7 @@ Tutejszej parafii czterech chłopów z Pakotulska oddawało żyto i owies. [3]
 
 Był tu urząd stanu cywilnego dla Pakotulska. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
-**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Gockowo](https://adamzorib.github.io/gockowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Pakotulsko na mapie z 1935 roku
 
