@@ -178,7 +178,7 @@ W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów po
 
 W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
 
-O wojnie i o wiośnie 1945 roku w Pakotulsku nie znaleźliśmy żadnego źródła. Nie wiemy też, co stało się z ostatnim dziedzicem.
+O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zajęła radziecka 19. armia. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
 
 ## Od 1945 · PGR, dęby i restauracja „Pod Kormoranem”
 
@@ -267,6 +267,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [47](https://archive.org/details/fiz-32)
 
 **26 X 1928** — Nowy zakaz strzelania do kormoranów. [47](https://archive.org/details/fiz-32)
+
+**27 II 1945** — Wieś zajmuje 19. armia. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
@@ -633,6 +635,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
+65. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku. Pod 27 lutego: Pakotulsko, 19. armia. — Tekst rozpoznany maszynowo · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O roku 1945 i pierwszych osadnikach nie znaleźliśmy żadnego źródła. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O roku 1945 mamy tylko jedną datę, a o pierwszych osadnikach nie znaleźliśmy żadnego źródła. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
