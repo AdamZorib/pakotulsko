@@ -176,7 +176,7 @@ Kormorany stały się w Niemczech rzadkie. W maju 1912 roku gazeta pisała, �
 
 W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [47](https://archive.org/details/fiz-32) Minęło niespełna czterdzieści lat od polowania, na którym zabito trzydzieści kormoranów.
 
-W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Wycieczki przychodziły co roku, ale wejść wolno było tylko za zgodą dworu. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
+W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
 
 O wojnie i o wiośnie 1945 roku w Pakotulsku nie znaleźliśmy żadnego źródła. Nie wiemy też, co stało się z ostatnim dziedzicem.
 
@@ -184,7 +184,7 @@ O wojnie i o wiośnie 1945 roku w Pakotulsku nie znaleźliśmy żadnego źr
 
 ### Zgubiony dowód
 
-Po wojnie wróciła polska nazwa. Jest już w urzędowym dzienniku z kwietnia 1947 roku. W marcu 1948 roku podano ją razem z dawną: Pagdanzig to Pakotulsko. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [51](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku jego dyrekcja ogłosiła, że zgubiła dowód rejestracyjny, i nazwała wieś po dawnemu, „Pakotolsk”. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku podał: Pagdanzig to Pakotulsko. W marcu 1948 roku powtórzył to drugi wykaz. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [51](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku dyrekcja zespołu PGR ogłosiła, że zgubiła dowód rejestracyjny ciężarówki marki Chevrolet. Wieś nazwała po dawnemu, „Pakotolsk”. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
 ### Dęby przy biurze
 
@@ -264,13 +264,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-**9 V 1927** — Pierwszy przepis o ochronie kormoranów. [47](https://archive.org/details/fiz-32)
+**9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [47](https://archive.org/details/fiz-32)
 
-**26 X 1928** — Drugi zakaz strzelania do kormoranów. [47](https://archive.org/details/fiz-32)
+**26 X 1928** — Nowy zakaz strzelania do kormoranów. [47](https://archive.org/details/fiz-32)
 
-**27 III 1948** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [51](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f)
+**28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-**XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+**XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny ciężarówki. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
 **23 I 1956** — Dwa dęby zostają pomnikami przyrody. [53](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552)
 
@@ -445,7 +445,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 54 (obraz 76): 22 IV 1352, osiem włók „circa bona dicta Packetilcz”; przypis Panskego: Pakotolsk to Pagdanzig — Odczyt ze skanu · XII 2026
 
 2. [P. Panske, Handfesten…, nr 117 (odnowienie przywileju Przechlewa)](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 131–132 (obrazy 153–154): 13 VII 1377, jezioro Pakindanczk; indeks s. 233 (obraz 255) — Odczyt ze skanu · XII 2026
+   S. 131–132 (obrazy 153–154): 13 VII 1377, jezioro Pakindanczk; indeks s. 234 (obraz 256) — Odczyt ze skanu · XII 2026
 
 3. [K. Kościński, Przechlewo i okolica (Roczniki TNT 16), 1909](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) · PL  
    S. 75–76 (obrazy 81–82): rozdział „Pakotolsko (Packdanzig)”: nazwa, Schumanowie i Konarscy, Powalscy, Grabowski, kupiec Höpfner — Odczyt ze skanu · XII 2026
@@ -541,7 +541,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 162, nr 122: 17 domów, 31 gospodarstw, 205 osób — Odczyt ze skanu · XII 2026
 
 34. [S. Ramułt, Statystyka ludności kaszubskiej, 1899](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
-   Obraz 193: Pagdanzig w 1890 r.: 232 osoby, 95 ewangelików i 137 katolików — Odczyt ze skanu · XII 2026
+   S. 181 (obraz 385), nr 122: Pagdanzig w 1890 r.: 232 osoby, 95 ewangelików i 137 katolików — Odczyt ze skanu · XII 2026
 
 35. [Der Gesellige, Grudziądz, 23 II 1897, nr 45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) · DE  
    Robotnicy rozbijają urnę, bo liczą na pieniądze; drugą ratuje rządca — Odczyt ze skanu · XII 2026
@@ -589,13 +589,13 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Kormorany z polskiego Pomorza przylatują z lasu za granicą; dziedzic ma go wyciąć — Tekst rozpoznany maszynowo · XII 2026
 
 50. [Szczeciński Dziennik Wojewódzki, 28 IV 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
-   S. 12: Pakotulsko w wykazie nazw — Tekst rozpoznany maszynowo · XII 2026
+   S. 251 (obraz 13), nr 44: Pakotulsko, dawna nazwa Pagdanzig; ogłoszenie z 6 III 1947 — Odczyt ze skanu · XII 2026
 
 51. [Szczeciński Dziennik Wojewódzki, 27 III 1948, nr 4](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) · PL  
-   S. 6: Pagdanzig – Pakotulsko, powiat człuchowski — Tekst rozpoznany maszynowo · XII 2026
+   S. 61 (obraz 7): Pakotulsko, powiat człuchowski, dawna nazwa Pagdanzig — Odczyt ze skanu · XII 2026
 
 52. [Dziennik Urzędowy WRN w Koszalinie, 30 XII 1950](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a) · PL  
-   S. 11: Dyrekcja Zespołu PGR Pakotolsk zgubiła dowód rejestracyjny — Tekst rozpoznany maszynowo · XII 2026
+   S. 30 (obraz 12): Dyrekcja Zespołu PGR Pakotolsk, okręg szczecinecki, zgłasza zagubienie dowodu rejestracyjnego ciężarówki Chevrolet — Odczyt ze skanu · XII 2026
 
 53. [Dziennik Urzędowy WRN w Koszalinie, 15 III 1956, nr 2](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) · PL  
    S. 2: dwa dęby przy biurze PGR uznane za pomniki przyrody 23 I 1956 r. — Tekst rozpoznany maszynowo · XII 2026
