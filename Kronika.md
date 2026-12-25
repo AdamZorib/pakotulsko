@@ -124,6 +124,14 @@ Następnego lata śmierć przyszła do folwarku. 9 czerwca 1889 roku dworski by
 
 W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361)
 
+Kormoranów mimo to przybywało. W 1894 roku na polowaniach padło ich osiemdziesiąt, a do tego 120 czapli. Gazeta nazwała je „bardzo szkodliwymi rabusiami ryb”. [68](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_176_247428/page/n5) Wiosną następnego roku przyleciało ich tyle, że wiele przepędzono strzałami, zanim zaczęły wysiadywać jaja. W samym lipcu zabito 85. Gazeta z Grudziądza zapowiedziała: „W przyszłym roku zamierza się je całkowicie wytępić”. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
+
+![Wyrok na kormorany](assets/wytepic-1895.webp)
+
+Gazeta z Grudziądza, sierpień 1895 roku. W szóstym wierszu zapowiedź wytępienia kormoranów. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
+
+Nie udało się. Trzydzieści dwa lata później w tym samym lesie nie wolno było do nich strzelać. [48](https://archive.org/details/fiz-32)
+
 ### Szkoła w kościele
 
 Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
@@ -164,7 +172,15 @@ Dwaj synowie barona już nie żyli. Po Konradzie zmarł w marcu 1898 roku Erns
 
 ### Złote gody i wojna
 
-26 marca 1912 roku baronostwo obchodzili złote gody. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561) Cztery lata później, 26 sierpnia 1916 roku, ich wnuk Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) Jego ojciec też zgłosił się na wojnę, choć miał 67 lat. Zmarł w służbie 28 kwietnia 1917 roku. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
+26 marca 1912 roku baronostwo obchodzili złote gody. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
+
+W 1913 roku wydano książkę ze spisem milionerów Prus Wschodnich i Zachodnich. Jest w niej także Albrecht von der Goltz z Pakotulska. Należał do „zwykłych milionerów”, czyli najniższej grupy: miał od jednego do dwóch milionów marek. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
+
+26 sierpnia 1916 roku wnuk baronostwa Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) Jego ojciec też zgłosił się na wojnę, choć miał 67 lat. Zmarł w służbie 28 kwietnia 1917 roku. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
+
+![Lista milionerów](assets/milioner-1913.webp)
+
+Baron von der Goltz z Pakotulska w spisie z 1913 roku. Ktoś postawił przy nim krzyżyk ołówkiem. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
 ## 1918–1945 · Las pod ochroną
 
@@ -176,7 +192,15 @@ W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [21](h
 
 Kormorany stały się w Niemczech rzadkie. W maju 1912 roku gazeta pisała, że gnieżdżą się tylko tutaj. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610) W 1914 roku naliczono około trzydziestu gniazd i tyle samo czaplich. [45](https://archive.org/details/berichtdeswestpr4119west)
 
-W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [48](https://archive.org/details/fiz-32) Minęło niespełna czterdzieści lat od polowania, na którym zabito trzydzieści kormoranów.
+W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [48](https://archive.org/details/fiz-32)
+
+### Tysiąc kilometrów
+
+W maju 1933 roku człowiek o nazwisku Stadie zakładał w Pakotulsku kormoranom obrączki z numerami stacji ptaków w Rossitten na Mierzei Kurońskiej. Ptak numer 32299 dostał swoją 28 maja. Trzy miesiące później znaleziono go tysiąc kilometrów stąd, w mieście, które dziś nazywa się Zrenjanin i leży w Serbii. Numer 38739 dotarł w te same strony. Znaleziono go tydzień przed Bożym Narodzeniem. [67](https://archive.org/details/aquila5158194451magy/page/n365)
+
+Rok wcześniej obrączkę dostała tu czapla. Pierwszego grudnia znaleziono ją na Węgrzech, 890 kilometrów stąd. [67](https://archive.org/details/aquila5158194451magy/page/n365)
+
+### Buki z gniazdami
 
 W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
 
@@ -194,11 +218,25 @@ Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku poda
 
 ### Czy to Francuzi zjedli kormorany?
 
-Las z kormoranami został rezerwatem. W 1971 roku miał 22,3 hektara i nazywał się „Osiedle Kormoranów”. Leżał na południe od wsi, w stronę Zawady. Gazeta pisała, że to największy taki rezerwat w Polsce. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W marcu 1956 roku minister leśnictwa zrobił z lasu rezerwat. Miał chronić „największą na terenie kraju kolonię kormoranów”. Od marca do końca lipca wolno było wejść tylko w wyznaczone miejsca. [71](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf) Rezerwat nazwano „Osiedle Kormoranów”. Miał 22,3 hektara i leżał na południe od wsi, w stronę Zawady. Gazeta pisała, że to największy taki rezerwat w Polsce. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+
+„Gdzie są kormorany? Nawet mały człuchowianin odpowie wam, że w Pakotolsku”, pisała gazeta w sierpniu 1967 roku. „Gdy jednak spytacie go, którędy się tam jedzie i jak się tam w ogóle dostać, zwiesi bezradnie ręce”. Drogowskazy były malutkie i pokazywały zły kierunek. Do lasu prowadziła marna polna droga. Na miejscu stały tylko tablice z zakazem wstępu. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66709)
 
 W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie z okolicy żartowali, że to przez Francuzów: skoro jedzą żaby i ślimaki, to może i kormorany. Leśnicy tłumaczyli to inaczej. Ptakom przeszkadzały częste wycieczki, więc część najpewniej przeniosła się gdzie indziej. Restauracja w Przechlewie nazywała się wtedy „Pod Kormoranem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
 Na 28 maja 1972 roku poczta w [Człuchowie](https://adamzorib.github.io/czluchow/) przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
+
+### Dlaczego odleciały
+
+We wrześniu 1972 roku gazeta pisała o pięciuset gniazdach. Dodała, że wiszą w koronach „obumierających buków”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Odchody tylu ptaków są żrące i niszczyły las. Kormorany same zniszczyły sobie dom. W 1984 roku nie było już ani jednego. Czaple zostały do końca lat osiemdziesiątych. [74](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
+
+W 2007 roku kormorany gnieździły się na wyspie jeziora Rychnowskiego. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) Czy to potomkowie ptaków z Pakotulska, nie wiemy. Rezerwat nadal nazywa się „Osiedle Kormoranów”. Chroni dziś stary las bukowy, ponad dwadzieścia hektarów. [75](http://www.czarne-czluchowskie.szczecinek.lasy.gov.pl/rezerwaty-przyrody)
+
+### Frontowiec za ladą
+
+W 1972 roku do Pakotulska wprowadził się z żoną Kazimierz Burgat. Prowadzili ośrodek kultury i sklep. Pochodził z Pińska. Gdy wybuchła wojna, miał dziewiętnaście lat. Walczył w radzieckiej partyzantce, potem jako dowódca kompanii w polskim wojsku. Na warszawskiej Pradze został ranny w głowę, pod Kołobrzegiem w kolano i rękę. Po kilku tygodniach wyszedł ze szpitala, wrócił do swoich i poszedł z nimi na Berlin. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
+
+W 2005 roku prezydent dał mu Złoty Krzyż Zasługi. Reporterowi Burgat powiedział, że po wojnie nie zapisał się do żadnej partii. „Nie byłem nawet w ORMO”, żartował. „Miałem swoją wizję życia, której jestem wierny do dzisiaj”. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
 
 ### Na sali i za salą
 
@@ -211,6 +249,8 @@ Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W P
 ### Dziś
 
 W 2021 roku w Pakotulsku mieszkało 150 osób. [61](https://pl.wikipedia.org/wiki/Pakotulsko) Po cmentarzu ewangelickim zostało w 1993 roku kilkanaście drzew, konwalie i ślad dwóch mogił. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
+
+W 2001 roku gazeta pisała o dwóch przedwojennych cmentarzach w Pakotulsku. Metalowe krzyże trafiły na złom, a ziemia pod nagrobkami była rozkopana. „Przecież tam nie ma żadnych skarbów”, mówił nadleśniczy Ireneusz Jażdżewski. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) Sto cztery lata wcześniej robotnicy też szukali pieniędzy i rozbili starą urnę. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
 ## Kalendarium
 
@@ -254,6 +294,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1892** — Koniec osobnej gminy ewangelickiej. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
 
+**VII 1895** — W jeden miesiąc zabito 85 kormoranów. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
+
 **II 1897** — Robotnicy znajdują dwie urny i jedną rozbijają. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
 **28 XI 1897** — W pożarze ginie stara kobieta. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
@@ -261,6 +303,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **30 VIII 1899** — Gazeta prostuje: młody baron żyje. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 **26 III 1912** — Złote gody baronostwa. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
+
+**1913** — Albrecht von der Goltz w spisie milionerów. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
 **26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
@@ -270,6 +314,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 X 1928** — Nowy zakaz strzelania do kormoranów. [48](https://archive.org/details/fiz-32)
 
+**28 V 1933** — Kormoran dostaje obrączkę numer 32299. [67](https://archive.org/details/aquila5158194451magy/page/n365)
+
 **27 II 1945** — Wieś zajmuje 19. armia. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [51](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
@@ -278,9 +324,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 I 1956** — Dwa dęby zostają pomnikami przyrody. [54](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552)
 
+**19 III 1956** — Las z kormoranami zostaje rezerwatem. [71](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf)
+
 **1969** — W rezerwacie jest 250 gniazd kormoranów. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
 **28 V 1972** — Datownik z kormoranem, zapowiedziany na poczcie w Człuchowie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
+
+**1984** — W rezerwacie nie ma już kormoranów. [74](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
 
 **II 1985** — Kierownik zakładu rolnego krytykuje zebrania. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
@@ -342,6 +392,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Sigismund von Borcke** — wnuk barona, zginął w 1916 roku
 
 **Joachim von Borcke** — właściciel po pierwszej wojnie
+
+**Kazimierz Burgat** — frontowiec, prowadził sklep i ośrodek kultury
 
 **Józef Bogusz** — kierownik zakładu rolnego, 1985 rok
 
@@ -642,6 +694,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 66. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Pod 27 lutego: Pakotulsko, 19. armia. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Aquila (Budapeszt) 51–58, spis ptaków z obcymi obrączkami znalezionych na Węgrzech i w sąsiednich krajach](https://archive.org/details/aquila5158194451magy/page/n365) · DE  
+   S. 102: dwa kormorany zaobrączkowane w Pagdanzig 26 i 28 V 1933 (Rossitten 38739 i 32299), znalezione w Verbász i Nagybecskerek; s. 99: czapla siwa zaobrączkowana 28 V 1932 (Rossitten 32283), znaleziona w Németlad. — Odczyt ze skanu · XII 2026
+
+68. [Der Gesellige (Grudziądz), nr 176, 31 VII 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_176_247428/page/n5) · DE  
+   Kreis Schlochau, 28 lipca: 120 czapli i 80 kormoranów zastrzelonych w bukowym lesie barona von der Goltza. — Odczyt ze skanu · XII 2026
+
+69. [Der Gesellige (Grudziądz), nr 195, 21 VIII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4) · DE  
+   Kreis Schlochau, 18 sierpnia: 40 czapli i 85 kormoranów w lipcu; w następnym roku kormorany mają być wytępione. — Odczyt ze skanu · XII 2026
+
+70. [Jahrbuch des Vermögens und Einkommens der Millionäre in den Provinzen Ost- und Westpreußen, 1913](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33) · DE  
+   S. 24, „Einfache Millionäre in Westpreußen. Land”: Freiherr Albrecht v. d. Goltz, Pagdanzig, Kreis Schlochau. — Odczyt ze skanu · XII 2026
+
+71. [Monitor Polski 1956, nr 32, poz. 407](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf) · PL  
+   Zarządzenie Ministra Leśnictwa z 19 III 1956: rezerwat „Osiedle Kormoranów” w Pakotulsku, 22,30 ha. — Sprawdzono ze źródłem · XII 2026
+
+72. [Głos Słupski, nr 196, 18 VIII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66709) · PL  
+   „Gdzie są kormorany?”: do rezerwatu w Pakotulsku nie prowadzi żaden dobry drogowskaz. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Głos Słupski, nr 248, 4 IX 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) · PL  
+   Szlakami miłośników regionu: około 500 gniazd w obumierających bukach. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Wikipedia: Osiedle Kormoranów (za folderem gminy Przechlewo)](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w) · PL  
+   392 gniazda w 1963 roku; w 1969 roku 800 kormoranów i 480 czapli; w 1984 roku kormoranów już nie było. — Opracowanie wtórne · odczyt XII 2026
+
+75. [Nadleśnictwo Czarne Człuchowskie: rezerwaty przyrody](http://www.czarne-czluchowskie.szczecinek.lasy.gov.pl/rezerwaty-przyrody) · PL  
+   Rezerwat „Osiedle Kormoranów” dziś: stary las bukowy, 20,38 ha, plan ochrony z 30 I 2012. — Sprawdzono ze źródłem · XII 2026
+
+76. [Dziennik Bałtycki, dodatek człuchowski, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+   Kormorany gniazdują na jednej z wysp jeziora Rychnowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Dziennik Bałtycki, dodatek człuchowski, 22 VII 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945) · PL  
+   M. Rutkowski, „Frontowiec z krwi i kości”: Kazimierz Burgat z Pakotulska. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Dziennik Człuchowski, nr 15, 13 IV 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) · PL  
+   Zniszczone cmentarze przedwojenne; wypowiedź nadleśniczego Ireneusza Jażdżewskiego. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
