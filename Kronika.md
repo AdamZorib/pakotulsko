@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Jezioro, w którym nie wolno łowić
 
-Pakotulsko leży nad północnym końcem Jeziora Szczytno, tam gdzie wpada do niego Brda. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Do 1945 roku wieś nazywała się Pagdanzig. [51](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Przez większość swoich dziejów była po prostu dworem z kilkunastoma domami.
+Pakotulsko leży nad północnym końcem Jeziora Szczytno, tam gdzie wpada do niego Brda. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Do 1945 roku wieś nazywała się Pagdanzig. [52](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Przez większość swoich dziejów była po prostu dworem z kilkunastoma domami.
 
 ### Osiem łanów, których nie było
 
@@ -14,7 +14,7 @@ Sędzia Dobrowoj miał obiecane osiem [łanów](https://adamzorib.github.io/czar
 
 Dokument dla synów sędziego Dobrowoja, po łacinie, w druku z 1921 roku. Nazwa wsi stoi w szóstym wierszu pod datą. Na dole wydawca wyjaśnia: „Pakotolsk to polska nazwa Pagdanzig”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W niektórych opracowaniach czytamy o wzmiance z 1325 roku. [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Takiego dokumentu nie znaleźliśmy. Najpewniej ktoś kiedyś przestawił cyfry.
+W niektórych opracowaniach czytamy o wzmiance z 1325 roku. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Takiego dokumentu nie znaleźliśmy. Najpewniej ktoś kiedyś przestawił cyfry.
 
 ### Pakindanczk
 
@@ -78,7 +78,7 @@ Następny dziedzic zbudował prawdziwy kościół, w 1798 roku. Był mały, a�
 
 ![Pogdantzig](assets/mapa1800.webp)
 
-Wieś na mapie z pomiarów z lat 1796–1802. Leży nad samym końcem jeziora. Biała smuga to płótno, na które naklejono mapę. [61](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Wieś na mapie z pomiarów z lat 1796–1802. Leży nad samym końcem jeziora. Biała smuga to płótno, na które naklejono mapę. [62](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Wiatrak z piłą
 
@@ -98,117 +98,119 @@ Początek artykułu „Gmina ewangelicka w Pagdanzig”. [14](https://www.digit
 
 Redakcja poprosiła o więcej wiadomości. [14](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Autora nie znamy i nikt inny go nie potwierdził. Mógł przesadzać, bo chciał wyprosić pomoc. Kościół należał wtedy do pastora z [Olszanowa](https://adamzorib.github.io/olszanowo/), a od 1852 roku do pastora z [Sąpolna](https://adamzorib.github.io/sapolno/). [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
+W grudniu 1849 roku sejm w Berlinie czytał skargę dziedzica von der Goltza. Podniesiono mu podatek z dwóch do czterech talarów, bo urząd uznał, że ma własny las Kaltfließ i płaci leśniczemu. Las był królewski. [16](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=496)
+
 ## 1871–1918 · Baron, kowal i rozbita urna
 
 ### Dwór
 
-W 1871 roku cały majątek, z dwiema osadami, miał piętnaście domów i 188 mieszkańców. [16](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dziedzicem był baron Albrecht von der Goltz, który się tu urodził. W 1862 roku ożenił się z Albertine von Zitzewitz. Znamy ośmioro ich dzieci. Córeczka Rosa zmarła w marcu 1869 roku. Miała około czterech lat. [17](https://www.digitale-sammlungen.de/de/view/bsb12075507?page=271) [18](https://www.digitale-sammlungen.de/de/view/bsb10917715?page=841) [25](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439)
+W 1871 roku cały majątek, z dwiema osadami, miał piętnaście domów i 188 mieszkańców. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) Dziedzicem był baron Albrecht von der Goltz, który się tu urodził. W 1862 roku ożenił się z Albertine von Zitzewitz. Znamy ośmioro ich dzieci. Córeczka Rosa zmarła w marcu 1869 roku. Miała około czterech lat. [18](https://www.digitale-sammlungen.de/de/view/bsb12075507?page=271) [19](https://www.digitale-sammlungen.de/de/view/bsb10917715?page=841) [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439)
 
 ### Ratunek na jeziorze
 
-25 marca 1886 roku na jeziorze załamał się lód pod robotnikiem Koglinem i jego żoną. Uratowali ich kowal August Kreß i robotnik Johann Kühn, obaj z Pakotulska. Prezes rejencji pochwalił ich w dzienniku urzędowym za „wielkie zdecydowanie” i za to, że narazili własne życie. [22](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up) [23](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_126_139455)
+25 marca 1886 roku na jeziorze załamał się lód pod robotnikiem Koglinem i jego żoną. Uratowali ich kowal August Kreß i robotnik Johann Kühn, obaj z Pakotulska. Prezes rejencji pochwalił ich w dzienniku urzędowym za „wielkie zdecydowanie” i za to, że narazili własne życie. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up) [24](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_126_139455)
 
 ![Pochwała dla kowala i robotnika](assets/lod1886.webp)
 
-Ogłoszenie w dzienniku urzędowym rejencji. [22](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
+Ogłoszenie w dzienniku urzędowym rejencji. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
 ### Wyścig
 
-Konrad, syn barona, był porucznikiem huzarów w Słupsku. W listopadzie 1888 roku jechał w wyścigu konnym, spadł i po kilku godzinach zmarł. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) Miał 24 lata. Szkolny wykaz z 1907 roku podaje inny dzień, 9 kwietnia, ale gazeta pisała o tym jak o nowej wiadomości 12 listopada. [25](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
+Konrad, syn barona, był porucznikiem huzarów w Słupsku. W listopadzie 1888 roku jechał w wyścigu konnym, spadł i po kilku godzinach zmarł. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) Miał 24 lata. Szkolny wykaz z 1907 roku podaje inny dzień, 9 kwietnia, ale gazeta pisała o tym jak o nowej wiadomości 12 listopada. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
 
-Następnego lata śmierć przyszła do folwarku. 9 czerwca 1889 roku dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
+Następnego lata śmierć przyszła do folwarku. 9 czerwca 1889 roku dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
 ### Siedemdziesiąt czapli
 
-W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361)
+W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361)
 
 ### Szkoła w kościele
 
-Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
+W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
 
 ![„Piękny przykład”](assets/zgoda1891.webp)
 
-Wiadomość z gazety w Elblągu o szkole i kościele. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
+Wiadomość z gazety w Elblągu o szkole i kościele. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
 
-Baron potrafił być mniej wyrozumiały. W listopadzie 1890 roku na zebraniu wyborczym w Przechlewie groził aresztem rolnikowi, który nie chciał wyjść z sali. Opisuje to [kronika Konarzyn](https://adamzorib.github.io/konarzyny/#sala). [29](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89)
+Baron potrafił być mniej wyrozumiały. W listopadzie 1890 roku na zebraniu wyborczym w Przechlewie groził aresztem rolnikowi, który nie chciał wyjść z sali. Opisuje to [kronika Konarzyn](https://adamzorib.github.io/konarzyny/#sala). [30](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89)
 
-W 1892 roku zniesiono osobną gminę ewangelicką i włączono ją do Przechlewa. [32](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) Kiedy zniknął sam kościół, nie wiemy. Kościński pisał o nim jeszcze w 1909 roku. Na mapie ze zdjęć z 1921 roku już go nie ma. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
+W 1892 roku zniesiono osobną gminę ewangelicką i włączono ją do Przechlewa. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) Kiedy zniknął sam kościół, nie wiemy. Kościński pisał o nim jeszcze w 1909 roku. Na mapie ze zdjęć z 1921 roku już go nie ma. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
 
 ### Liczyli na pieniądze
 
-W lutym 1897 roku robotnicy wozili piasek i trafili na grób obłożony kamieniami. Stały w nim dwie urny. Jedną rozbili, „bo mieli nadzieję znaleźć w niej pieniądze”. Drugą uratował rządca, który akurat nadszedł. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) Tak zniknęło naczynie, które leżało w ziemi najpewniej ponad dwa tysiące lat. Muzeum w Gdańsku dostało od barona dwie duże urny z takiego samego grobu. [36](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=329) Czy jedna z nich to ta uratowana, nie wiadomo.
+W lutym 1897 roku robotnicy wozili piasek i trafili na grób obłożony kamieniami. Stały w nim dwie urny. Jedną rozbili, „bo mieli nadzieję znaleźć w niej pieniądze”. Drugą uratował rządca, który akurat nadszedł. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) Tak zniknęło naczynie, które leżało w ziemi najpewniej ponad dwa tysiące lat. Muzeum w Gdańsku dostało od barona dwie duże urny z takiego samego grobu. [37](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=329) Czy jedna z nich to ta uratowana, nie wiadomo.
 
 ![Dwie urny](assets/urna1897.webp)
 
-Wiadomość z 21 lutego 1897 roku. Jedną urnę „robotnicy rozbili”, drugą „uratował” rządca. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
+Wiadomość z 21 lutego 1897 roku. Jedną urnę „robotnicy rozbili”, drugą „uratował” rządca. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
 ### Oszczędności
 
-Jesienią tego samego roku, 28 listopada rano, spłonął dom robotników. Stara kobieta zostawiła w środku oszczędności i chciała je ratować. Płonący dom zawalił się na nią i zginęła. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up) Jej nazwiska gazeta nie podała.
+Jesienią tego samego roku, 28 listopada rano, spłonął dom robotników. Stara kobieta zostawiła w środku oszczędności i chciała je ratować. Płonący dom zawalił się na nią i zginęła. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up) Jej nazwiska gazeta nie podała.
 
 ![Oszczędności](assets/pozar1897.webp)
 
-Wiadomość o pożarze z 28 listopada 1897 roku. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
+Wiadomość o pożarze z 28 listopada 1897 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
 ### Fałszywa wiadomość
 
-Dwaj synowie barona już nie żyli. Po Konradzie zmarł w marcu 1898 roku Ernst, porucznik artylerii w Bydgoszczy. [25](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [38](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
+Dwaj synowie barona już nie żyli. Po Konradzie zmarł w marcu 1898 roku Ernst, porucznik artylerii w Bydgoszczy. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 ![Sprostowanie](assets/upadek1899.webp)
 
-„Przy upadku z konia nie stracił życia”. Gazeta z Grudziądza, 30 sierpnia 1899 roku. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
+„Przy upadku z konia nie stracił życia”. Gazeta z Grudziądza, 30 sierpnia 1899 roku. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 ### Złote gody i wojna
 
-26 marca 1912 roku baronostwo obchodzili złote gody. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561) Cztery lata później, 26 sierpnia 1916 roku, ich wnuk Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [45](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
+26 marca 1912 roku baronostwo obchodzili złote gody. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561) Cztery lata później, 26 sierpnia 1916 roku, ich wnuk Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) Jego ojciec też zgłosił się na wojnę, choć miał 67 lat. Zmarł w służbie 28 kwietnia 1917 roku. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
 ## 1918–1945 · Las pod ochroną
 
 ### Jedenaścioro i szesnaścioro
 
-W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [45](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### Do 150 marek za strzał
 
-Kormorany stały się w Niemczech rzadkie. W maju 1912 roku gazeta pisała, że gnieżdżą się tylko tutaj. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610) W 1914 roku naliczono około trzydziestu gniazd i tyle samo czaplich. [44](https://archive.org/details/berichtdeswestpr4119west)
+Kormorany stały się w Niemczech rzadkie. W maju 1912 roku gazeta pisała, że gnieżdżą się tylko tutaj. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610) W 1914 roku naliczono około trzydziestu gniazd i tyle samo czaplich. [45](https://archive.org/details/berichtdeswestpr4119west)
 
-W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [47](https://archive.org/details/fiz-32) Minęło niespełna czterdzieści lat od polowania, na którym zabito trzydzieści kormoranów.
+W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [48](https://archive.org/details/fiz-32) Minęło niespełna czterdzieści lat od polowania, na którym zabito trzydzieści kormoranów.
 
-W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [49](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
+W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [50](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
 
-O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zajęła radziecka 19. armia. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
+O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zajęła radziecka 19. armia. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
 
 ## Od 1945 · PGR, dęby i restauracja „Pod Kormoranem”
 
 ### Zgubiony dowód
 
-Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku podał: Pagdanzig to Pakotulsko. W marcu 1948 roku powtórzył to drugi wykaz. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [51](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku dyrekcja zespołu PGR ogłosiła, że zgubiła dowód rejestracyjny ciężarówki marki Chevrolet. Wieś nazwała po dawnemu, „Pakotolsk”. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku podał: Pagdanzig to Pakotulsko. W marcu 1948 roku powtórzył to drugi wykaz. [51](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [52](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku dyrekcja zespołu PGR ogłosiła, że zgubiła dowód rejestracyjny ciężarówki marki Chevrolet. Wieś nazwała po dawnemu, „Pakotolsk”. [53](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
 ### Dęby przy biurze
 
-23 stycznia 1956 roku dwa dęby przy biurze PGR uznano za pomniki przyrody. Starszy miał około czterystu lat i pień o obwodzie 4,85 metra. [53](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) Mógł więc rosnąć tu już wtedy, gdy hrabia Eberstein kupował „małe dobra”. Piętnaście lat później stał nadal, a do wsi prowadziła stara aleja bukowa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+23 stycznia 1956 roku dwa dęby przy biurze PGR uznano za pomniki przyrody. Starszy miał około czterystu lat i pień o obwodzie 4,85 metra. [54](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) Mógł więc rosnąć tu już wtedy, gdy hrabia Eberstein kupował „małe dobra”. Piętnaście lat później stał nadal, a do wsi prowadziła stara aleja bukowa. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Czy to Francuzi zjedli kormorany?
 
-Las z kormoranami został rezerwatem. W 1971 roku miał 22,3 hektara i nazywał się „Osiedle Kormoranów”. Leżał na południe od wsi, w stronę Zawady. Gazeta pisała, że to największy taki rezerwat w Polsce. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+Las z kormoranami został rezerwatem. W 1971 roku miał 22,3 hektara i nazywał się „Osiedle Kormoranów”. Leżał na południe od wsi, w stronę Zawady. Gazeta pisała, że to największy taki rezerwat w Polsce. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie z okolicy żartowali, że to przez Francuzów: skoro jedzą żaby i ślimaki, to może i kormorany. Leśnicy tłumaczyli to inaczej. Ptakom przeszkadzały częste wycieczki, więc część najpewniej przeniosła się gdzie indziej. Restauracja w Przechlewie nazywała się wtedy „Pod Kormoranem”. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
+W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie z okolicy żartowali, że to przez Francuzów: skoro jedzą żaby i ślimaki, to może i kormorany. Leśnicy tłumaczyli to inaczej. Ptakom przeszkadzały częste wycieczki, więc część najpewniej przeniosła się gdzie indziej. Restauracja w Przechlewie nazywała się wtedy „Pod Kormoranem”. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
-Na 28 maja 1972 roku poczta w [Człuchowie](https://adamzorib.github.io/czluchow/) przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
+Na 28 maja 1972 roku poczta w [Człuchowie](https://adamzorib.github.io/czluchow/) przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
 
 ### Na sali i za salą
 
-W lutym 1985 roku w Przechlewie zebrała się partia. Głos zabrał Józef Bogusz, kierownik zakładu rolnego w Pakotulsku. Wspominał zebrania z czasów studiów: „Nie było tego, że co innego mówi się na sali, co innego za salą. A czy tak jest teraz?”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Gazeta nazwała to głosem ostrym, ale potrzebnym.
+W lutym 1985 roku w Przechlewie zebrała się partia. Głos zabrał Józef Bogusz, kierownik zakładu rolnego w Pakotulsku. Wspominał zebrania z czasów studiów: „Nie było tego, że co innego mówi się na sali, co innego za salą. A czy tak jest teraz?”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Gazeta nazwała to głosem ostrym, ale potrzebnym.
 
 ### Bez pracy
 
-Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W Pakotulsku mówiono przede wszystkim o jednym. „Martwi nas brak pracy. Ludzie nie wiedzą, co mają ze sobą zrobić”, powiedziała mieszkanka. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
+Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W Pakotulsku mówiono przede wszystkim o jednym. „Martwi nas brak pracy. Ludzie nie wiedzą, co mają ze sobą zrobić”, powiedziała mieszkanka. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
 ### Dziś
 
-W 2021 roku w Pakotulsku mieszkało 150 osób. [60](https://pl.wikipedia.org/wiki/Pakotulsko) Po cmentarzu ewangelickim zostało w 1993 roku kilkanaście drzew, konwalie i ślad dwóch mogił. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
+W 2021 roku w Pakotulsku mieszkało 150 osób. [61](https://pl.wikipedia.org/wiki/Pakotulsko) Po cmentarzu ewangelickim zostało w 1993 roku kilkanaście drzew, konwalie i ślad dwóch mogił. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
 
 ## Kalendarium
 
@@ -240,49 +242,49 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1852** — Kościół przechodzi pod opiekę pastora z Sąpolna. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-**25 III 1886** — Kreß i Kühn ratują małżeństwo, pod którym pękł lód. [22](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
+**25 III 1886** — Kreß i Kühn ratują małżeństwo, pod którym pękł lód. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
-**XI 1888** — Konrad von der Goltz ginie w wyścigu konnym. [24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
+**XI 1888** — Konrad von der Goltz ginie w wyścigu konnym. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
 
-**9 VI 1889** — Dworski byk zabija pasterza Flehmera. [26](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
+**9 VI 1889** — Dworski byk zabija pasterza Flehmera. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
-**22 VI 1890** — Polowanie: około 70 czapli i 30 kormoranów. [28](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973)
+**22 VI 1890** — Polowanie: około 70 czapli i 30 kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973)
 
-**IV 1891** — Lekcje mają być w kościele, dopóki nie stanie szkoła. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
+**IV 1891** — Lekcje mają być w kościele, dopóki nie stanie szkoła. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
-**1892** — Koniec osobnej gminy ewangelickiej. [32](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
+**1892** — Koniec osobnej gminy ewangelickiej. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
 
-**II 1897** — Robotnicy znajdują dwie urny i jedną rozbijają. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
+**II 1897** — Robotnicy znajdują dwie urny i jedną rozbijają. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
-**28 XI 1897** — W pożarze ginie stara kobieta. [37](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
+**28 XI 1897** — W pożarze ginie stara kobieta. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
-**30 VIII 1899** — Gazeta prostuje: młody baron żyje. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
+**30 VIII 1899** — Gazeta prostuje: młody baron żyje. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
-**26 III 1912** — Złote gody baronostwa. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
+**26 III 1912** — Złote gody baronostwa. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
 
-**26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [45](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
+**26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
-**1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+**1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
-**9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [47](https://archive.org/details/fiz-32)
+**9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [48](https://archive.org/details/fiz-32)
 
-**26 X 1928** — Nowy zakaz strzelania do kormoranów. [47](https://archive.org/details/fiz-32)
+**26 X 1928** — Nowy zakaz strzelania do kormoranów. [48](https://archive.org/details/fiz-32)
 
-**27 II 1945** — Wieś zajmuje 19. armia. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+**27 II 1945** — Wieś zajmuje 19. armia. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
-**28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [50](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+**28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [51](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-**XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny ciężarówki. [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+**XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny ciężarówki. [53](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
-**23 I 1956** — Dwa dęby zostają pomnikami przyrody. [53](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552)
+**23 I 1956** — Dwa dęby zostają pomnikami przyrody. [54](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552)
 
-**1969** — W rezerwacie jest 250 gniazd kormoranów. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
+**1969** — W rezerwacie jest 250 gniazd kormoranów. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
-**28 V 1972** — Datownik z kormoranem, zapowiedziany na poczcie w Człuchowie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
+**28 V 1972** — Datownik z kormoranem, zapowiedziany na poczcie w Człuchowie. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
 
-**II 1985** — Kierownik zakładu rolnego krytykuje zebrania. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
+**II 1985** — Kierownik zakładu rolnego krytykuje zebrania. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
-**wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
+**wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
 ## Liczby, nazwy, osoby
 
@@ -293,15 +295,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1772 | 66 | Razem z Pokrzywnicą. [10](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
-| 1867 | 204 | Dwór i jego domy. [16](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1871 | 188 | Dwie osady razem: 15 domów, 31 gospodarstw. [16](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
-| 1885 | 217 | 67 ewangelików i 150 katolików. [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) |
-| 1890 | 232 | 95 ewangelików i 137 katolików. [34](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
-| 1895 | 205 | 17 domów. [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
-| 1905 | 197 | 91 ewangelików i 106 katolików. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
-| 1910 | 160 | 18 domów. [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
-| 1925 | 215 | 92 ewangelików i 123 katolików. [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) |
-| 2021 | 150 | Spis powszechny. [60](https://pl.wikipedia.org/wiki/Pakotulsko) |
+| 1867 | 204 | Dwór i jego domy. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1871 | 188 | Dwie osady razem: 15 domów, 31 gospodarstw. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) |
+| 1885 | 217 | 67 ewangelików i 150 katolików. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) |
+| 1890 | 232 | 95 ewangelików i 137 katolików. [35](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) |
+| 1895 | 205 | 17 domów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
+| 1905 | 197 | 91 ewangelików i 106 katolików. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 160 | 18 domów. [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
+| 1925 | 215 | 92 ewangelików i 123 katolików. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) |
+| 2021 | 150 | Spis powszechny. [61](https://pl.wikipedia.org/wiki/Pakotulsko) |
 
 ### Imiona i nazwiska
 
@@ -345,11 +347,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 ### Gdzie szukać śladów rodziny?
 
-Szukaj zestawu *Pagdanzig, Kreis Schlochau*. Dawne dokumenty piszą też *Packetilcz*, *Packdantzke*, *Pogdanzig*, *Pakotelsk* i *Pakotolsk*. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [7](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=827) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Nie myl Pagdanzig z Pagelkau, czyli z [Pawłówkiem](https://adamzorib.github.io/pawlowko/).
+Szukaj zestawu *Pagdanzig, Kreis Schlochau*. Dawne dokumenty piszą też *Packetilcz*, *Packdantzke*, *Pogdanzig*, *Pakotelsk* i *Pakotolsk*. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [7](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=827) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Nie myl Pagdanzig z Pagelkau, czyli z [Pawłówkiem](https://adamzorib.github.io/pawlowko/).
 
-Urząd stanu cywilnego był w Lisewie, po niemiecku Lissau. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Z tutejszego kościoła ewangelickiego zachowały się trzy księgi: dwie z chrztami z lat 1829–1872 i 1873–1939 oraz jedna ze zgonami z lat 1831–1891. Są w Archiwum Diecezji Koszalińsko-Kołobrzeskiej. [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Katolików było tu więcej niż ewangelików. Należeli do parafii w Przechlewie. [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
+Urząd stanu cywilnego był w Lisewie, po niemiecku Lissau. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Z tutejszego kościoła ewangelickiego zachowały się trzy księgi: dwie z chrztami z lat 1829–1872 i 1873–1939 oraz jedna ze zgonami z lat 1831–1891. Są w Archiwum Diecezji Koszalińsko-Kołobrzeskiej. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Katolików było tu więcej niż ewangelików. Należeli do parafii w Przechlewie. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -361,23 +363,23 @@ Dotknij punktu na mapie, aby poznać jego związek z Pakotulskiem. Możesz prze
 
 ### Pakotulsko (Pagdanzig)
 
-Dwór, podwórze i kilkanaście domów. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+Dwór, podwórze i kilkanaście domów. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
 ### Przechlewo (Prechlau)
 
-W 1536 roku dwaj świadkowie z Pakotulska przysięgali w Chojnicach w sprawie tutejszego karczmarza. W 1892 roku zniesiono gminę ewangelicką w Pakotulsku i włączono ją do przechlewskiej. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [32](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
+W 1536 roku dwaj świadkowie z Pakotulska przysięgali w Chojnicach w sprawie tutejszego karczmarza. W 1892 roku zniesiono gminę ewangelicką w Pakotulsku i włączono ją do przechlewskiej. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
 
 ### Rudniki (Eisenhammer)
 
-Do 1891 roku chodziły tu do szkoły dzieci z Pakotulska. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
+Do 1891 roku chodziły tu do szkoły dzieci z Pakotulska. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
 ### Las kormoranów (Kormoranwald)
 
-W 1938 roku ptaki gnieździły się na bukach nad stromym brzegiem Brdy, tuż przed jeziorem. Późniejszy rezerwat opisywano dalej na południe. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W 1938 roku ptaki gnieździły się na bukach nad stromym brzegiem Brdy, tuż przed jeziorem. Późniejszy rezerwat opisywano dalej na południe. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Jezioro Szczytno (Ziethener See)
 
-W marcu 1886 roku załamał się lód pod małżeństwem Koglinów. Uratowali ich kowal i robotnik z Pakotulska. [22](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
+W marcu 1886 roku załamał się lód pod małżeństwem Koglinów. Uratowali ich kowal i robotnik z Pakotulska. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
 ### Pokrzywnica (Kopriewe)
 
@@ -385,7 +387,7 @@ Major Grabowski kupił ją w 1722 roku razem z Pakotulskiem. [3](https://polo
 
 ### Zawada (Zawadda)
 
-Część tej wsi też należała do majora Grabowskiego. Po drodze do niej leżał rezerwat kormoranów. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+Część tej wsi też należała do majora Grabowskiego. Po drodze do niej leżał rezerwat kormoranów. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Szczytno (Ziethen)
 
@@ -393,7 +395,7 @@ Tutejszej parafii czterech chłopów z Pakotulska oddawało żyto i owies. [3]
 
 ### Lisewo (Lissau)
 
-Był tu urząd stanu cywilnego dla Pakotulska. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
+Był tu urząd stanu cywilnego dla Pakotulska. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
 **Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -403,41 +405,41 @@ Zaczynamy od dworu i idziemy ulicą w dół, do szosy i jeziora. Część mie
 
 ### Podwórze dworskie (Gut)
 
-Duży czworobok z długimi budynkami. Tu mieszkali kolejno Goltzowie i Borckowie, a po wojnie był PGR. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [52](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+Duży czworobok z długimi budynkami. Tu mieszkali kolejno Goltzowie i Borckowie, a po wojnie był PGR. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [53](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
 ### Ogród przy dworze (Garten)
 
-W 1971 roku w tutejszym parku rosło kilka parusetletnich dębów. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W 1971 roku w tutejszym parku rosło kilka parusetletnich dębów. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Łąki (Wiesen)
 
-Mokrą dolinę za dworem pocięto rowami. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
+Mokrą dolinę za dworem pocięto rowami. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg)
 
 ### Domy przy ulicy (Dorfstraße)
 
-W 1895 roku w całym majątku, z dwiema osadami, na 17 domów przypadało 205 osób. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [33](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
+W 1895 roku w całym majątku, z dwiema osadami, na 17 domów przypadało 205 osób. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178)
 
 ### Cmentarz (Friedhof)
 
-Mapa pokazuje tu cmentarz. Najpewniej to ten, który założono na początku XX wieku. W 1993 roku zostały po nim drzewa i ślad dwóch mogił. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
+Mapa pokazuje tu cmentarz. Najpewniej to ten, który założono na początku XX wieku. W 1993 roku zostały po nim drzewa i ślad dwóch mogił. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [22](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
 
 ### Pomnik przyrody (N.D.)
 
-Skrót „N.D.” na mapie znaczy pomnik przyrody. Może to wielki głaz przy szosie, o którym w 1971 roku pisała gazeta. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+Skrót „N.D.” na mapie znaczy pomnik przyrody. Może to wielki głaz przy szosie, o którym w 1971 roku pisała gazeta. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 ### Trzcinowa wyspa (Rohrwerder)
 
-Mała wyspa na północnym końcu Jeziora Szczytno. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
+Mała wyspa na północnym końcu Jeziora Szczytno. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg)
 
 ## Pagdanzig im Kreis Schlochau
 
-Pakotulsko, bis 1945 Pagdanzig, liegt am Nordende des Großen Ziethener Sees, wo die Brahe einmündet. [63](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) 1352 werden die „bona dicta Packetilcz“ erwähnt. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 gehörte das Gut Krzysztof Konarski, nach 1625 dem Grafen Ludwig Christoph von Eberstein. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) 1694 wurde hier die Frau des Matz Donner als Hexe zum Feuertod verurteilt. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
+Pakotulsko, bis 1945 Pagdanzig, liegt am Nordende des Großen Ziethener Sees, wo die Brahe einmündet. [64](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) 1352 werden die „bona dicta Packetilcz“ erwähnt. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 gehörte das Gut Krzysztof Konarski, nach 1625 dem Grafen Ludwig Christoph von Eberstein. [5](https://jbc.bj.uj.edu.pl/Content/798568/NDIGDRUK048573.pdf) [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) 1694 wurde hier die Frau des Matz Donner als Hexe zum Feuertod verurteilt. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
 
-Spätestens 1822 war das Gut im Besitz der Freiherren von der Goltz, später der Familie von Borcke. [13](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=248) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) In den alten Buchen nisteten Kormorane und Reiher. 1927 und 1928 wurde das Schießen dort verboten. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) [47](https://archive.org/details/fiz-32)
+Spätestens 1822 war das Gut im Besitz der Freiherren von der Goltz, später der Familie von Borcke. [13](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=248) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) In den alten Buchen nisteten Kormorane und Reiher. 1927 und 1928 wurde das Schießen dort verboten. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) [48](https://archive.org/details/fiz-32)
 
-Einwohner: 188 im Jahr 1871, 217 im Jahr 1885, 197 im Jahr 1905, 160 im Jahr 1910. [16](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [40](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [41](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+Einwohner: 188 im Jahr 1871, 217 im Jahr 1885, 197 im Jahr 1905, 160 im Jahr 1910. [17](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [42](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
-Zur Familienforschung: Standesamt Lissau. Die evangelischen Kirchenbücher (Taufen 1829–1939, Tote 1831–1891) liegen im Diözesanarchiv in Koszalin. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [20](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
+Zur Familienforschung: Standesamt Lissau. Die evangelischen Kirchenbücher (Taufen 1829–1939, Tote 1831–1891) liegen im Diözesanarchiv in Koszalin. [20](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
 
 ## Źródła i opracowania
 
@@ -488,154 +490,157 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 15. [Breslauer Zeitung, 24 II 1845, nr 46](https://archive.org/details/jbc.bj.uj.edu.pl.0046_NDIGCZAS041932_112123534) · DE  
    Ten sam list z Pagdanzig w prasie codziennej — Tekst rozpoznany maszynowo · XII 2026
 
-16. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
+16. [Verhandlungen der Zweiten Kammer, 11 XII 1849](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=496) · DE  
+   Dziedzic von der Goltz skarży się na podatek podniesiony z 2 do 4 talarów; urząd policzył mu królewską leśniczówkę Kaltfließ — Tekst rozpoznany maszynowo · XII 2026
+
+17. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=502) · DE  
    S. 488, nr 153: 2 miejsca, 15 domów, 31 gospodarstw, 188 osób; w 1867 r. 204 — Odczyt ze skanu · XII 2026
 
-17. [Gothaisches genealogisches Taschenbuch der freiherrlichen Häuser, 1900](https://www.digitale-sammlungen.de/de/view/bsb12075507?page=271) · DE  
+18. [Gothaisches genealogisches Taschenbuch der freiherrlichen Häuser, 1900](https://www.digitale-sammlungen.de/de/view/bsb12075507?page=271) · DE  
    S. 255: „Unterzweig Pagdanzig”: Albrecht Siegmund v. d. Goltz, ur. w Pagdanzig 21 III 1836, żona Albertine von Zitzewitz, dzieci — Tekst rozpoznany maszynowo · XII 2026
 
-18. [Gothaisches genealogisches Taschenbuch der freiherrlichen Häuser, 1871](https://www.digitale-sammlungen.de/de/view/bsb10917715?page=841) · DE  
+19. [Gothaisches genealogisches Taschenbuch der freiherrlichen Häuser, 1871](https://www.digitale-sammlungen.de/de/view/bsb10917715?page=841) · DE  
    Córeczka Rosa Albertine Herta, ur. 28 III 1865, zmarła w marcu 1869 r.; Goltz także na Pflastermühl — Tekst rozpoznany maszynowo · XII 2026
 
-19. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+20. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
    S. 164–165, nr 122: 1446 ha, w tym 707 roli, 51 łąk, 561 lasu; urząd stanu cywilnego Lisewo — Odczyt ze skanu · XII 2026
 
-20. [Po ewangelicku, atlas dziedzictwa: Pakotulsko, kościół ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) · PL  
+21. [Po ewangelicku, atlas dziedzictwa: Pakotulsko, kościół ewangelicki](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) · PL  
    Dzieje kościoła i wsi, właściciele, ludność, księgi metrykalne; współrzędne — Opracowanie wtórne · odczyt XII 2026
 
-21. [Po ewangelicku, atlas dziedzictwa: Pakotulsko, cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html) · PL  
+22. [Po ewangelicku, atlas dziedzictwa: Pakotulsko, cmentarz](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html) · PL  
    Cmentarz z początku XX w.; karta z 30 IX 1993 r. — Opracowanie wtórne · odczyt XII 2026
 
-22. [Amtsblatt der Regierung zu Marienwerder, 1886, nr 21](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up) · DE  
+23. [Amtsblatt der Regierung zu Marienwerder, 1886, nr 21](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up) · DE  
    S. 156: pochwała dla kowala Augusta Kressa i robotnika Johanna Kühna za ratunek na jeziorze 25 III 1886 — Odczyt ze skanu · XII 2026
 
-23. [Thorner Presse, 1886, nr 126](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_126_139455) · DE  
+24. [Thorner Presse, 1886, nr 126](https://archive.org/details/kpbc.umk.pl.KM_01427_1886_126_139455) · DE  
    Ratunek na jeziorze: tonęli robotnik Koglin i jego żona z Abbau Prechlau — Tekst rozpoznany maszynowo · XII 2026
 
-24. [Thorner Ostdeutsche Zeitung, 14 XI 1888, nr 268](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) · DE  
+25. [Thorner Ostdeutsche Zeitung, 14 XI 1888, nr 268](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) · DE  
    Syn dziedzica, porucznik huzarów w Słupsku, ginie w wyścigu konnym — Tekst rozpoznany maszynowo · XII 2026
 
-25. [Program gimnazjum w Szczecinku, 1907 (wykaz maturzystów)](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) · DE  
+26. [Program gimnazjum w Szczecinku, 1907 (wykaz maturzystów)](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) · DE  
    Nr 566 Konrad v. d. Goltz, ur. 5 III 1864 w Pagdanzig, zm. 1888; Ernst, ur. 14 I 1870, zm. 1 III 1898 w Bydgoszczy — Odczyt ze skanu · XII 2026
 
-26. [Thorner Presse, VI 1889, nr 135](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up) · DE  
+27. [Thorner Presse, VI 1889, nr 135](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up) · DE  
    Dworski byk zabija pasterza na polu — Odczyt ze skanu · XII 2026
 
-27. [Thorner Presse, VI 1889, nr 147](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) · DE  
+28. [Thorner Presse, VI 1889, nr 147](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) · DE  
    Polowanie na czaple i kormorany 23 VI 1889 — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Altpreußische Zeitung, 28 VI 1890, nr 148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) · DE  
+29. [Altpreußische Zeitung, 28 VI 1890, nr 148](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) · DE  
    Polowanie w lesie bukowym: około 70 czapli i 30 kormoranów — Odczyt ze skanu · XII 2026
 
-29. [Bundesrat 1892, druk nr 84 (protest wyborczy v. Helldorff)](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89) · DE  
+30. [Bundesrat 1892, druk nr 84 (protest wyborczy v. Helldorff)](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89) · DE  
    S. 11: zeznanie Alberta v. d. Goltza z 3 III 1892 o zebraniu w Przechlewie 29 XI 1890 — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Der Gesellige, Grudziądz, 4 III 1891, nr 53](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) · DE  
+31. [Der Gesellige, Grudziądz, 4 III 1891, nr 53](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) · DE  
    Nowa szkoła w Pagdanzig; do czasu jej budowy lekcje w kościele; dotąd do 7 km do szkoły — Odczyt ze skanu · XII 2026
 
-31. [Altpreußische Zeitung, 3 VI 1891, nr 126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up) · DE  
+32. [Altpreußische Zeitung, 3 VI 1891, nr 126](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up) · DE  
    Katolicka religia w ewangelickim kościele, ewangelickie nabożeństwo w katolickiej klasie — Odczyt ze skanu · XII 2026
 
-32. [Amtsblatt der Regierung zu Marienwerder, 1892, s. 7](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) · DE  
+33. [Amtsblatt der Regierung zu Marienwerder, 1892, s. 7](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) · DE  
    Dokument z 8 XII 1891 i 2 I 1892 r. o zniesieniu gminy w Pagdanzig — Sprawdzono ze źródłem · XII 2026
 
-33. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
    S. 162, nr 122: 17 domów, 31 gospodarstw, 205 osób — Odczyt ze skanu · XII 2026
 
-34. [S. Ramułt, Statystyka ludności kaszubskiej, 1899](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
+35. [S. Ramułt, Statystyka ludności kaszubskiej, 1899](https://polona.pl/preview/84e3a6fc-bc58-47f0-b424-81021bd988c4) · PL  
    S. 181 (obraz 385), nr 122: Pagdanzig w 1890 r.: 232 osoby, 95 ewangelików i 137 katolików — Odczyt ze skanu · XII 2026
 
-35. [Der Gesellige, Grudziądz, 23 II 1897, nr 45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) · DE  
+36. [Der Gesellige, Grudziądz, 23 II 1897, nr 45](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) · DE  
    Robotnicy rozbijają urnę, bo liczą na pieniądze; drugą ratuje rządca — Odczyt ze skanu · XII 2026
 
-36. [Amtlicher Bericht des Westpreussischen Provinzial-Museums za rok 1898](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=329) · DE  
+37. [Amtlicher Bericht des Westpreussischen Provinzial-Museums za rok 1898](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=329) · DE  
    Dwie duże urny z grobu skrzynkowego, dar barona v. d. Goltza — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Thorner Presse, 4 XII 1897, nr 284](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up) · DE  
+38. [Thorner Presse, 4 XII 1897, nr 284](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up) · DE  
    28 XI 1897: pożar domu robotników, starsza kobieta ginie, wracając po oszczędności — Odczyt ze skanu · XII 2026
 
-38. [Thorner Zeitung, 22 VIII 1899, nr 196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) · DE  
+39. [Thorner Zeitung, 22 VIII 1899, nr 196](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) · DE  
    Pierwsza, BŁĘDNA wiadomość o śmierci młodego Goltza z Gockowa — Tekst rozpoznany maszynowo · XII 2026
 
-39. [Der Gesellige, Grudziądz, 30 VIII 1899, nr 203](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up) · DE  
+40. [Der Gesellige, Grudziądz, 30 VIII 1899, nr 203](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up) · DE  
    Sprostowanie: Goltz przeżył; pękł mu strzemienny pas, pęknięta czaszka i kolano — Odczyt ze skanu · XII 2026
 
-40. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+41. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
    S. 116–117, nr 125: 17 domów, 30 gospodarstw, 197 osób; 91 ewangelików, 106 katolików, wszyscy z językiem niemieckim — Odczyt ze skanu · XII 2026
 
-41. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
+42. [Gemeindelexikon, regencja Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
    Nr 125: 18 domów, 160 osób; 78 ewangelików, 82 katolików, wszyscy z językiem niemieckim — Odczyt ze skanu · XII 2026
 
-42. [Die Presse, III 1912, nr 76](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561) · DE  
+43. [Die Presse, III 1912, nr 76](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561) · DE  
    Złote gody baronostwa 26 III 1912 r. — Tekst rozpoznany maszynowo · XII 2026
 
-43. [Die Presse, V 1912, nr 125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610) · DE  
+44. [Die Presse, V 1912, nr 125](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610) · DE  
    Kormorany w lesie Pagdanzig: „die einzigen Stellen in Deutschland” — Tekst rozpoznany maszynowo · XII 2026
 
-44. [Bericht des Westpreußischen Botanisch-Zoologischen Vereins 41, 1919](https://archive.org/details/berichtdeswestpr4119west) · DE  
+45. [Bericht des Westpreußischen Botanisch-Zoologischen Vereins 41, 1919](https://archive.org/details/berichtdeswestpr4119west) · DE  
    Obserwacje z lat 1908 i 1914: około 30 gniazd kormoranów i tyle samo czaplich; wycięte buki z gniazdami — Tekst rozpoznany maszynowo · XII 2026
 
-45. [A. v. Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) · DE  
+46. [A. v. Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) · DE  
    Sigismund v. Borcke, ur. 26 XII 1895 w Pagdanzig, poległ 26 VIII 1916 pod Thiepval; jego ojciec, mąż Toski v. d. Goltz, zmarł w 1917 r. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Statystyka szkół ludowych, stan z 1 V 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
+47. [Statystyka szkół ludowych, stan z 1 V 1927, rejencja Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) · DE  
    S. 75, nr 292: szkoła ewangelicka, 1 klasa, 27 dzieci: 11 ewangelików i 16 katolików — Odczyt ze skanu · XII 2026
 
-47. [Fischerei-Zeitung 32, 1929, nr 4](https://archive.org/details/fiz-32) · DE  
+48. [Fischerei-Zeitung 32, 1929, nr 4](https://archive.org/details/fiz-32) · DE  
    Rozporządzenie policyjne z Piły z 26 X 1928: zakaz strzelania do kormoranów w lesie Pagdanzig, kara do 150 marek — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Heimat-Kalender für den Kreis Dt. Krone, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) · DE  
+49. [Heimat-Kalender für den Kreis Dt. Krone, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up) · DE  
    S. 101–102: „Der Kormoranwald bei Pagdanzig” ze zdjęciem R. Frasego (obrazy n102–n103) — Odczyt ze skanu · XII 2026
 
-49. [Łowiec Polski, 20 VIII 1936, nr 24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) · PL  
+50. [Łowiec Polski, 20 VIII 1936, nr 24](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) · PL  
    Kormorany z polskiego Pomorza przylatują z lasu za granicą; dziedzic ma go wyciąć — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Szczeciński Dziennik Wojewódzki, 28 IV 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+51. [Szczeciński Dziennik Wojewódzki, 28 IV 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
    S. 251 (obraz 13), nr 44: Pakotulsko, dawna nazwa Pagdanzig; ogłoszenie z 6 III 1947 — Odczyt ze skanu · XII 2026
 
-51. [Szczeciński Dziennik Wojewódzki, 27 III 1948, nr 4](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) · PL  
+52. [Szczeciński Dziennik Wojewódzki, 27 III 1948, nr 4](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) · PL  
    S. 61 (obraz 7): Pakotulsko, powiat człuchowski, dawna nazwa Pagdanzig — Odczyt ze skanu · XII 2026
 
-52. [Dziennik Urzędowy WRN w Koszalinie, 30 XII 1950](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a) · PL  
+53. [Dziennik Urzędowy WRN w Koszalinie, 30 XII 1950](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a) · PL  
    S. 30 (obraz 12): Dyrekcja Zespołu PGR Pakotolsk, okręg szczecinecki, zgłasza zagubienie dowodu rejestracyjnego ciężarówki Chevrolet — Odczyt ze skanu · XII 2026
 
-53. [Dziennik Urzędowy WRN w Koszalinie, 15 III 1956, nr 2](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) · PL  
+54. [Dziennik Urzędowy WRN w Koszalinie, 15 III 1956, nr 2](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) · PL  
    S. 2: dwa dęby przy biurze PGR uznane za pomniki przyrody 23 I 1956 r. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Głos Słupski, 25 VI 1969, nr 161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807) · PL  
+55. [Głos Słupski, 25 VI 1969, nr 161](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807) · PL  
    250 gniazd kormoranów, rok wcześniej ponad 300; żart o Francuzach i mięsie kormoranów — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Koszaliński, 29 VI 1971, nr 180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
+56. [Głos Koszaliński, 29 VI 1971, nr 180](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033) · PL  
    Głaz przy szosie, aleja bukowa, dąb o obwodzie 4,85 m, rezerwat 22,3 ha — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Słupski, V 1972, nr 147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) · PL  
+57. [Głos Słupski, V 1972, nr 147](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) · PL  
    Okolicznościowy datownik pocztowy z kormoranami z okazji konkursu przyrodniczego — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Zbliżenia, 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) · PL  
+58. [Zbliżenia, 1983](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747) · PL  
    Fontanna z kormoranami w Człuchowie nawiązuje do rezerwatu — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Pomorza, 20 II 1985, nr 43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) · PL  
+59. [Głos Pomorza, 20 II 1985, nr 43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) · PL  
    Kierownik zakładu rolnego w Pakotulsku krytykuje zebrania partyjne — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Człuchowski, 5 IV 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397) · PL  
+60. [Dziennik Człuchowski, 5 IV 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397) · PL  
    Zebranie: „Ludzie nie wiedzą, co mają ze sobą zrobić” — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Wikipedia: Pakotulsko](https://pl.wikipedia.org/wiki/Pakotulsko) · PL  
+61. [Wikipedia: Pakotulsko](https://pl.wikipedia.org/wiki/Pakotulsko) · PL  
    Współrzędne 53°47′53″N 17°11′52″E, 150 mieszkańców w 2021 r., sołectwo — Opracowanie wtórne · odczyt XII 2026
 
-61. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+62. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000: „Pogdantzig” nad północnym końcem jeziora. — Odczyt ze skanu · XII 2026
 
-62. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
+63. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Północna część wsi: podwórze dworskie („Gut”), ogród, łąki z rowami. — Odczyt ze skanu · XII 2026
 
-63. [Meßtischblatt 1∶25 000, arkusz 2269 Förstenau, zdjęcie 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
+64. [Meßtischblatt 1∶25 000, arkusz 2269 Förstenau, zdjęcie 1921, wydanie 1926, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) · MAPA  
    Południowa część wsi, cmentarz, szosa, jezioro, wyspa „Rohrwerder” i ujście Brdy. — Odczyt ze skanu · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-65. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+66. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku. Pod 27 lutego: Pakotulsko, 19. armia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
