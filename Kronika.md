@@ -196,7 +196,7 @@ Las z kormoranami został rezerwatem. W 1971 roku miał 22,3 hektara i nazyw
 
 W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie z okolicy żartowali, że to przez Francuzów: skoro jedzą żaby i ślimaki, to może i kormorany. Leśnicy tłumaczyli to inaczej. Ptakom przeszkadzały częste wycieczki, więc część najpewniej przeniosła się gdzie indziej. Restauracja w Przechlewie nazywała się wtedy „Pod Kormoranem”. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
-Na 28 maja 1972 roku poczta w Człuchowie przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
+Na 28 maja 1972 roku poczta w [Człuchowie](https://adamzorib.github.io/czluchow/) przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
 
 ### Na sali i za salą
 
