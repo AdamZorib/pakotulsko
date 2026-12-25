@@ -124,7 +124,7 @@ W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które ży
 
 ### Szkoła w kościele
 
-Do 1891 roku dzieci chodziły do szkoły w Rudnikach. W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
 
@@ -395,7 +395,7 @@ Tutejszej parafii czterech chłopów z Pakotulska oddawało żyto i owies. [3]
 
 Był tu urząd stanu cywilnego dla Pakotulska. [19](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
-**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [Stołczno](https://adamzorib.github.io/stolczno/) · [Grodzisko](https://adamzorib.github.io/grodzisko/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Szczytno](https://adamzorib.github.io/szczytno/) · [Rudniki](https://adamzorib.github.io/rudniki/) · [Przechlewo](https://adamzorib.github.io/przechlewo/) · [Dąbrowa Człuchowska](https://adamzorib.github.io/dabrowa/) · [Rzeczenica](https://adamzorib.github.io/rzeczenica/) · [Pawłówko](https://adamzorib.github.io/pawlowko/) · [Nowa Wieś](https://adamzorib.github.io/nowa-wies/) · [Sąpolno](https://adamzorib.github.io/sapolno/) · [Bielsko](https://adamzorib.github.io/bielsko/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Pakotulsko na mapie z 1935 roku
 
