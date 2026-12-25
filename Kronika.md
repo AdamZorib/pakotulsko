@@ -136,7 +136,9 @@ Kormoranów mimo to przybywało. W 1894 roku na polowaniach padło ich osiemdz
 
 Gazeta z Grudziądza, sierpień 1895 roku. W szóstym wierszu zapowiedź wytępienia kormoranów. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
-Nie udało się. Trzydzieści dwa lata później w tym samym lesie nie wolno było do nich strzelać. [48](https://archive.org/details/fiz-32)
+Prawie się udało. Pod koniec kwietnia 1897 roku gazeta napisała, że kormorany są w dużej mierze wytępione. Czapli było za to znowu kilkaset. Na razie do nich nie strzelano. Czekano, aż młode nauczą się latać, bo wtedy miało być „piękne polowanie”. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
+
+Kormorany jednak przetrwały. Trzydzieści lat później w tym samym lesie nie wolno było do nich strzelać. [48](https://archive.org/details/fiz-32)
 
 ### Szkoła w kościele
 
@@ -161,6 +163,8 @@ W lutym 1897 roku robotnicy wozili piasek i trafili na grób obłożony kamie
 Wiadomość z 21 lutego 1897 roku. Jedną urnę „robotnicy rozbili”, drugą „uratował” rządca. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
 ### Oszczędności
+
+29 kwietnia 1897 roku wieczorem piorun uderzył w stodołę barona. Spłonęło całe siano i słoma dla zwierząt. Budynek był ubezpieczony. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
 
 Jesienią tego samego roku, 28 listopada rano, spłonął dom robotników. Stara kobieta zostawiła w środku oszczędności i chciała je ratować. Płonący dom zawalił się na nią i zginęła. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up) Jej nazwiska gazeta nie podała.
 
@@ -303,6 +307,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1895** — W jeden miesiąc zabito 85 kormoranów. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
 **II 1897** — Robotnicy znajdują dwie urny i jedną rozbijają. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
+
+**29 IV 1897** — Piorun zapala stodołę barona. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
 
 **28 XI 1897** — W pożarze ginie stara kobieta. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
@@ -742,6 +748,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
    S. 90: 25 VIII 1887: Pagdanzig, Gr. Ziethensee, dwie wyspy. — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, Grudziądz, nr 102, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 30 kwietnia: piorun w Pakotulsku i czaple — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
