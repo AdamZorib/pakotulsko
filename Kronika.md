@@ -114,11 +114,17 @@ W 1871 roku cały majątek, z dwiema osadami, miał piętnaście domów i 18
 
 Ogłoszenie w dzienniku urzędowym rejencji. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
+### Fiołek na wyspie
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 25 sierpnia był w Pakotulsku i badał wielkie jezioro na południe od wsi. Na wyspie porośniętej drzewami, tej najdalej na południe, znalazł fiołek przedziwny. Na drugiej wyspie, przy odpływie, rosły driakwie. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
+
 ### Wyścig
 
 Konrad, syn barona, był porucznikiem huzarów w Słupsku. W listopadzie 1888 roku jechał w wyścigu konnym, spadł i po kilku godzinach zmarł. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) Miał 24 lata. Szkolny wykaz z 1907 roku podaje inny dzień, 9 kwietnia, ale gazeta pisała o tym jak o nowej wiadomości 12 listopada. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
 
-Następnego lata śmierć przyszła do folwarku. 9 czerwca 1889 roku dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
+Jego młodszy brat, Ernst Leo Sigismund, zdał maturę w Szczecinku w 1891 roku. Też został oficerem. Umarł w Bydgoszczy 1 marca 1893 roku. Miał dwadzieścia trzy lata. [79](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58)
+
+Latem 1889 roku śmierć przyszła do folwarku. 9 czerwca dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
 ### Siedemdziesiąt czapli
 
@@ -164,7 +170,7 @@ Wiadomość o pożarze z 28 listopada 1897 roku. [38](https://archive.org/det
 
 ### Fałszywa wiadomość
 
-Dwaj synowie barona już nie żyli. Po Konradzie zmarł w marcu 1898 roku Ernst, porucznik artylerii w Bydgoszczy. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
+Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 ![Sprostowanie](assets/upadek1899.webp)
 
@@ -730,6 +736,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Dziennik Człuchowski, nr 15, 13 IV 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) · PL  
    Zniszczone cmentarze przedwojenne; wypowiedź nadleśniczego Ireneusza Jażdżewskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+79. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58) · DE  
+   S. 57: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102) · DE  
+   S. 90: 25 VIII 1887: Pagdanzig, Gr. Ziethensee, dwie wyspy. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
