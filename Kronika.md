@@ -140,6 +140,10 @@ Prawie się udało. Pod koniec kwietnia 1897 roku gazeta napisała, że kormora
 
 Kormorany jednak przetrwały. Trzydzieści lat później w tym samym lesie nie wolno było do nich strzelać. [48](https://archive.org/details/fiz-32)
 
+### Jedyny las, który zostanie
+
+W styczniu 1891 roku gazeta pisała, że w powiecie człuchowskim znikają prywatne lasy. Tartaki parowe pracowały pełną siłą. W Nowej Brdzie nie było już czego ciąć. Tylko jeden prywatny las miał zostać dla następnych pokoleń: ten w Pakotulsku. Tu po wycięciu drzew od razu sadzono nowe. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+
 ### Szkoła w kościele
 
 Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
@@ -153,6 +157,10 @@ Wiadomość z gazety w Elblągu o szkole i kościele. [32](https://archive.o
 Baron potrafił być mniej wyrozumiały. W listopadzie 1890 roku na zebraniu wyborczym w Przechlewie groził aresztem rolnikowi, który nie chciał wyjść z sali. Opisuje to [kronika Konarzyn](https://adamzorib.github.io/konarzyny/#sala). [30](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89)
 
 W 1892 roku zniesiono osobną gminę ewangelicką i włączono ją do Przechlewa. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) Kiedy zniknął sam kościół, nie wiemy. Kościński pisał o nim jeszcze w 1909 roku. Na mapie ze zdjęć z 1921 roku już go nie ma. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
+
+### Pierwszy jeleń
+
+Od 1893 roku ludzie widywali w tej okolicy jelenie. Wcześniej najpewniej ich tu nie było. 18 sierpnia 1894 roku baron von der Goltz z Pakotulska ustrzelił dwunastaka, czyli jelenia, który ma na porożu dwanaście odnóg. Gazeta napisała, że to pierwszy taki przypadek. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
 ### Liczyli na pieniądze
 
@@ -300,9 +308,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **22 VI 1890** — Polowanie: około 70 czapli i 30 kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973)
 
+**I 1891** — Gazeta: tylko las w Pakotulsku zostanie dla następnych pokoleń. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
+
 **IV 1891** — Lekcje mają być w kościele, dopóki nie stanie szkoła. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up)
 
 **1892** — Koniec osobnej gminy ewangelickiej. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
+
+**18 VIII 1894** — Baron von der Goltz strzela jelenia dwunastaka. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
 **VII 1895** — W jeden miesiąc zabito 85 kormoranów. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
@@ -751,6 +763,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Der Gesellige”, Grudziądz, nr 102, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 30 kwietnia: piorun w Pakotulsku i czaple — Odczyt ze skanu · XII 2026
+
+82. [„Der Gesellige”, Grudziądz, nr 195, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4) · DE  
+   Wiadomość z Przechlewa z sierpnia: jeleń ustrzelony 18 sierpnia — Odczyt ze skanu · XII 2026
+
+83. [„Der Gesellige”, Grudziądz, nr 19, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 17 stycznia: wycinka prywatnych lasów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
