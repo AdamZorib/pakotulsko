@@ -260,6 +260,12 @@ W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów po
 
 Ochrona pomogła. W lipcu 1931 roku gazeta z Mannheimu pisała, że koło Przechlewa żyją „ostatnie kormorany Niemiec”. Było ich już tyle, że co roku wolno było zastrzelić sześćdziesiąt. Inaczej niszczyły drzewa i wyjadały za dużo ryb. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2)
 
+### Von Borcke i cudze długi
+
+Właściciel Pakotulska Joachim von Borcke miał też zajęcia poza majątkiem. W [Człuchowie](https://adamzorib.github.io/czluchow/) zamykano spółdzielnię, która kupowała i sprzedawała towary dla rolników. Borcke był jednym z dwóch ludzi, którzy mieli ją rozliczyć. Drugi to Wilhelm Wendt z [Ględowa](https://adamzorib.github.io/gledowo/). 6 lutego 1928 roku obaj wykazali przed sądem, że spółdzielnia nie ma z czego płacić. Tego dnia ogłoszono jej upadłość. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) W grudniu 1929 roku z długami nie radziła sobie spółka Johannamühle w [Czarnem](https://adamzorib.github.io/czarne/), do której należał [tamtejszy tartak](https://adamzorib.github.io/czarne/miasto/#zaklady47). Sąd powołał Borckego do komitetu, który pilnował spraw jej wierzycieli. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQRZ62NKGAGJPHOR47REDE34XEICIEZJ?issuepage=20)
+
+W maju 1934 roku gazeta urzędowa podała, że Borcke został zastępcą przewodniczącego związku mleczarskiego w Pile. Nie wybrali go rolnicy. Powołał go z Berlina szef centralnego związku mleczarskiego, w porozumieniu z nazistowskim przywódcą rolników w prowincji. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2XJGPWZQU5VS6CXELLYPTQZ7HIJQFZZX?issuepage=1)
+
 ### Tysiąc kilometrów
 
 W maju 1933 roku człowiek o nazwisku Stadie zakładał w Pakotulsku kormoranom obrączki z numerami stacji ptaków w Rossitten na Mierzei Kurońskiej. Ptak numer 32299 dostał swoją 28 maja. Trzy miesiące później znaleziono go tysiąc kilometrów stąd, w mieście, które dziś nazywa się Zrenjanin i leży w Serbii. Numer 38739 dotarł w te same strony. Znaleziono go tydzień przed Bożym Narodzeniem. [68](https://archive.org/details/aquila5158194451magy/page/n365)
@@ -298,7 +304,7 @@ W marcu 1956 roku minister leśnictwa zrobił z lasu rezerwat. Miał chronić
 
 W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie z okolicy żartowali, że to przez Francuzów: skoro jedzą żaby i ślimaki, to może i kormorany. Leśnicy tłumaczyli to inaczej. Ptakom przeszkadzały częste wycieczki, więc część najpewniej przeniosła się gdzie indziej. Restauracja w Przechlewie nazywała się wtedy „Pod Kormoranem”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
 
-Na 28 maja 1972 roku poczta w [Człuchowie](https://adamzorib.github.io/czluchow/) przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
+Na 28 maja 1972 roku poczta w Człuchowie przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
 
 ### Dwa tysiące trzysta trzydzieści godzin
 
@@ -435,6 +441,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 **9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [49](https://archive.org/details/fiz-32)
+
+**6 II 1928** — Joachim von Borcke zgłasza niewypłacalność spółdzielni rolniczej z Człuchowa. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19)
 
 **26 X 1928** — Nowy zakaz strzelania do kormoranów. [49](https://archive.org/details/fiz-32)
 
@@ -981,6 +989,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) · PL  
    S. 14: „Walka o puchar i skrzynkę”, XVI Gminny Turniej Wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 9 II 1928](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) · DE  
+   S. 19: 6 II 1928 upadłość spółdzielni rolniczej w Człuchowie, likwidator Joachim von Borcke z Pakotulska. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 16 XII 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQRZ62NKGAGJPHOR47REDE34XEICIEZJ?issuepage=20) · DE  
+   S. 20: 10 XII 1929, komitet wierzycieli spółki „Johannamühle” w Czarnem, w nim von Borcke. — Odczyt ze skanu · XII 2026
+
+118. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2XJGPWZQU5VS6CXELLYPTQZ7HIJQFZZX?issuepage=1) · DE  
+   S. 1: powołanie władz związków mleczarskich, Joachim von Borcke z Pakotulska zastępcą przewodniczącego w Pile. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
