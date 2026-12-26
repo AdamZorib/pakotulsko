@@ -42,7 +42,7 @@ W 1570 roku spisywano podatek. Szlachcic Krzysztof Konarski miał tu folwark i
 
 Hrabia Ludwig Christoph von Eberstein z Nowogardu na Pomorzu siedział w areszcie domowym. Wymknął się z niego i 2 lutego 1625 roku ożenił się w Brodnicy z Magdaleną von Farensbach. Teść miał wiele tytułów, ale mało pieniędzy. Chyba jednak pomógł zięciowi, bo ten wkrótce po ślubie kupił „małe dobra Pagdanzig” od Polaka Konarskiego. [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597)
 
-Potem chciał je sprzedać. Umówił się z Heinrichem von der Goltz na 18 000 złotych, ale umowa upadła. W końcu majątek kupił rotmistrz Egidius Kleist. [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) Kiedy to było, źródło nie mówi.
+Potem chciał je sprzedać. Umówił się z Heinrichem von der Goltz na 18 000 złotych, ale umowa upadła. W końcu majątek kupił rotmistrz Egidius Kleist. [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) Kiedy to było, źródło nie mówi.
 
 W 1648 roku podatek płacił stąd „Graff”. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Po niemiecku to słowo znaczy „hrabia”. Może to więc wcale nie było nazwisko, tylko ślad po Ebersteinie. Pięć lat później czterech tutejszych chłopów dawało księdzu w [Szczytnie](https://adamzorib.github.io/szczytno/) po pół korca żyta i tyle samo owsa. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -60,7 +60,7 @@ Streszczenie akt procesu, wydrukowane w 1829 roku. Ostatnie słowa znaczą: �
 
 ### Majorowie i córki
 
-W 1722 roku Jan Lewald-Powalski sprzedał Pakotulsko, Pokrzywnicę i część Zawady majorowi Franciszkowi Władysławowi Grabowskiemu za 14 300 złotych. Około 1746 roku odziedziczyły je dwie córki majora, Adamina Dorota i Antonina Franciszka. Druga wyszła za Dębińskiego. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1772 roku, gdy przyszli Prusacy, wieś należała do pana von Dembińskiego. [10](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+W 1722 roku Jan Lewald-Powalski sprzedał Pakotulsko, Pokrzywnicę i część Zawady majorowi Franciszkowi Władysławowi Grabowskiemu za 14 300 złotych. Około 1746 roku odziedziczyły je dwie córki majora, Adamina Dorota i Antonina Franciszka. Druga wyszła za Dębińskiego. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) W 1772 roku, gdy przyszli Prusacy, wieś należała do pana von Dembińskiego. [10](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
 
 ## 1772–1871 · Kościół za mały dla obcych
 
@@ -190,7 +190,11 @@ Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/d
 
 ### Dwa razy drożej
 
-Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [85](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Tak samo nazywali się dziedzice [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [85](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Tak samo nazywali się dziedzice [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+
+![„Piąty właściciel”](assets/u_kopriwe1913.webp)
+
+Wiadomość z Przechlewa z 18 grudnia 1913 roku. Druk na końcu słowa Kopriwe trochę się zatarł. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
 ### Złote gody i wojna
 
@@ -292,7 +296,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VI 1694** — Żona Matza Donnera skazana za czary na śmierć w ogniu. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
 
-**1722** — Major Grabowski kupuje dobra za 14 300 złotych. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+**1722** — Major Grabowski kupuje dobra za 14 300 złotych. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1788** — Nabożeństwa w dworskim browarze. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -543,7 +547,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 239: „Pakotielski ad parochiam Czitno”: folwark Krzysztofa Konarskiego; osiem włók zniszczonych przez ogień w ciągu czterech lat — Odczyt ze skanu · XII 2026
 
 6. [Landbuch des Herzogthums Pommern und des Fürstenthums Rügen, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) · DE  
-   S. 1609: hrabia Ludwig Christoph von Eberstein po ślubie w 1625 r. kupuje „das kleine Gut Pagdanzig” od Konarskiego; umowa z Heinrichem v. d. Goltz za 18 000 zł, potem rotmistrz Egidius Kleist — Odczyt ze skanu · XII 2026
+   S. 1609: hrabia Ludwig Christoph von Eberstein po ślubie w 1625 r. kupuje „das kleine Gut Pagdanzig” od Konarskiego; umowa z Heinrichem v. d. Goltz za 18 000 zł, potem rotmistrz Egidius Kleist — Odczyt ze skanu · XII 2026
 
 7. [Słownik geograficzny Królestwa Polskiego, t. VII, 1886, hasło Pakotolsk](https://www.digitale-sammlungen.de/de/view/bsb11523037?page=827) · PL  
    Taryfa z 1648 r. i wizytacja z 1653 r.; obszar i budynki w 1868 r.; czaple w lesie bukowym — Tekst rozpoznany maszynowo · XII 2026
@@ -711,7 +715,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Współrzędne 53°47′53″N 17°11′52″E, 150 mieszkańców w 2021 r., sołectwo — Opracowanie wtórne · odczyt XII 2026
 
 62. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV, pomiar 1796–1802](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000: „Pogdantzig” nad północnym końcem jeziora. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000: „Pogdantzig” nad północnym końcem jeziora. — Odczyt ze skanu · XII 2026
 
 63. [Meßtischblatt 1∶25 000, arkusz 2169 Prechlau, pomiar 1921, wydanie 1927, uzupełnienia 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2169_Prechlau_1935_uniberk_C057608403.jpg) · MAPA  
    Północna część wsi: podwórze dworskie („Gut”), ogród, łąki z rowami. — Odczyt ze skanu · XII 2026
