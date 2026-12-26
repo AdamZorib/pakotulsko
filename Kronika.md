@@ -188,6 +188,10 @@ Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/d
 
 „Przy upadku z konia nie stracił życia”. Gazeta z Grudziądza, 30 sierpnia 1899 roku. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
+### Dwa razy drożej
+
+Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [85](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Tak samo nazywali się dziedzice [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+
 ### Złote gody i wojna
 
 26 marca 1912 roku baronostwo obchodzili złote gody. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
@@ -329,6 +333,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 III 1912** — Złote gody baronostwa. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
 
 **1913** — Albrecht von der Goltz w spisie milionerów. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
+
+**XII 1913** — Pokrzywnica ma piątego właściciela w sześć lat. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
 **26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
@@ -772,6 +778,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
    S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Raddatz z Pakotulska — Odczyt ze skanu · XII 2026
+
+85. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) · DE  
+   S. 408 (obraz 484): Furbach, właściciel majątku Kopriewe, zostaje zastępcą naczelnika okręgu Przechlewo — Odczyt ze skanu · XII 2026
+
+86. [„Die Presse”, Toruń, nr 298, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) · DE  
+   Wiadomość z Przechlewa z 18 grudnia: ceny majątków rosną — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
