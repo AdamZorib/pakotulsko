@@ -348,6 +348,10 @@ W 2005 roku prezydent dał mu Złoty Krzyż Zasługi. Reporterowi Burgat powie
 
 W lutym 1985 roku w Przechlewie zebrała się partia. Głos zabrał Józef Bogusz, kierownik zakładu rolnego w Pakotulsku. Wspominał zebrania z czasów studiów: „Nie było tego, że co innego mówi się na sali, co innego za salą. A czy tak jest teraz?”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Gazeta nazwała to głosem ostrym, ale potrzebnym.
 
+Bogusz urodził się w Poznaniu. Po studiach trafił do PGR w Przechlewie, do dyrektora Krzysztofa Jałtuszewskiego. Zakład w Pakotulsku dostał, gdy miał dwadzieścia pięć lat. „Nie był pokornym podwładnym”, napisała gazeta. Jesienią 1986 roku, jako trzydziestolatek, został dyrektorem PGR w Biesowicach. Wygrał konkurs. Gospodarstwo miało czterdzieści milionów złotych straty. „Moja żona do tej pory nie wie o ile mniej zarabiam”, przyznał. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469)
+
+Do Jałtuszewskiego nadal zwracał się „szefie”. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469) W maju 1989 roku gazeta wydrukowała listę kandydatów na posłów. Bogusz i jego dawny szef ubiegali się o ten sam mandat, przeznaczony dla partii. Kandydatów było pięciu. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
+
 ### Teatrzyk i cukierki
 
 W maju 1985 roku, po pierwszomajowym pochodzie w Przechlewie, młodzieżowa organizacja ZSMP zaprosiła całą gminę na festyn do zakładu rolnego w Pakotulsku. Sprzedawano starocie, książki i sprzęt sportowy. Dzieci prowadziły teatrzyki lalkowe. Najlepsi w zawodach dostali nagrody, a dzieci cukierki. Zbierano też pieniądze na światowy festiwal młodzieży w Moskwie. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
@@ -515,6 +519,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **II 1985** — Kierownik zakładu rolnego krytykuje zebrania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
 **V 1985** — Festyn dla całej gminy w zakładzie rolnym. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
+
+**X 1986** — Józef Bogusz przyjeżdża do Biesowic jako nowy dyrektor PGR. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469)
 
 **wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
@@ -1054,6 +1060,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [„Dziennik Człuchowski”, 17 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) · PL  
    „Będzie wojna z armatką”: huk na polu hodowcy z Pakotulska. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Głos Pomorza, 22–23 XI 1986, nr 273 (10702)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469) · PL  
+   S. 3: reportaż o Józefie Boguszu, nowym dyrektorze PGR w Biesowicach. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Głos Pomorza, 16 V 1989, nr 114 (11454)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) · PL  
+   S. 3: lista kandydatów na posłów, mandat nr 347. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
