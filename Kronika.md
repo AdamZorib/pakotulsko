@@ -280,9 +280,15 @@ O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zaj�
 
 Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku podał: Pagdanzig to Pakotulsko. W marcu 1948 roku powtórzył to drugi wykaz. [52](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [53](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku dyrekcja zespołu PGR ogłosiła, że zgubiła dowód rejestracyjny ciężarówki marki Chevrolet. Wieś nazwała po dawnemu, „Pakotolsk”. [54](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
+### Postój kajakarzy
+
+W sierpniu 1953 roku płynął Brdą z przyjaciółmi ksiądz Karol Wojtyła, późniejszy papież Jan Paweł II. Strona internetowa o jego spływach podaje, że 25 sierpnia kajakarze odpoczywali w Pakotulsku, tam gdzie jest teraz stanica, czyli postój dla kajaków. [108](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) Skąd to wiadomo, nie pisze. Drugiego źródła nie znaleźliśmy. Trasa się jednak zgadza: tego dnia grupa była na jeziorze Szczytno Wielkie. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) Na jego brzegu jest pole biwakowe w Pakotulsku. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) Następnego dnia kajakarze byli w [Sąpolnie](https://adamzorib.github.io/sapolno/#kajak). [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565)
+
 ### Dęby przy biurze
 
 23 stycznia 1956 roku dwa dęby przy biurze PGR uznano za pomniki przyrody. Starszy miał około czterystu lat i pień o obwodzie 4,85 metra. [55](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) Mógł więc rosnąć tu już wtedy, gdy hrabia Eberstein kupował „małe dobra”. Piętnaście lat później stał nadal, a do wsi prowadziła stara aleja bukowa. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+
+Gminny folder, wydany najwcześniej w 2006 roku, wymienia w Pakotulsku już trzy dęby, które są pomnikami przyrody. Jest też wielki głaz. Ma w obwodzie około sześciu metrów. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf)
 
 ### Czy to Francuzi zjedli kormorany?
 
@@ -300,6 +306,8 @@ We wrześniu 1968 roku traktorzysta z PGR w Pakotulsku był trzeci w wojewó
 
 W żniwa i przy ziemniakach pracowały w PGR-ach także rodziny pracowników, przeważnie kobiety. Za 1969 rok nagradzano tych, którzy pomagali najwięcej. W całym województwie przeciętny pomocnik pracował przez miesiąc. Gazeta wymieniła trzy kobiety, które pracowały najdłużej. Pierwsza była z Pakotulska. Miała 2330 godzin. Druga miała 1990. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
+Przyjeżdżali tu też harcerze. W sierpniu 1973 roku nauczycielka z Poznania opowiedziała gazecie, że kilka lat wcześniej spędziła w Pakotulsku wakacje na obozie. Wróciła i uznała, że wieś zmieniła się na korzyść. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73069)
+
 ### Dlaczego odleciały
 
 We wrześniu 1972 roku gazeta pisała o pięciuset gniazdach. Dodała, że wiszą w koronach „obumierających buków”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Odchody tylu ptaków są żrące i niszczyły las. Kormorany same zniszczyły sobie dom. W 1984 roku nie było już ani jednego. Czaple zostały do końca lat osiemdziesiątych. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
@@ -316,9 +324,21 @@ W 2005 roku prezydent dał mu Złoty Krzyż Zasługi. Reporterowi Burgat powie
 
 W lutym 1985 roku w Przechlewie zebrała się partia. Głos zabrał Józef Bogusz, kierownik zakładu rolnego w Pakotulsku. Wspominał zebrania z czasów studiów: „Nie było tego, że co innego mówi się na sali, co innego za salą. A czy tak jest teraz?”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Gazeta nazwała to głosem ostrym, ale potrzebnym.
 
+### Teatrzyk i cukierki
+
+W maju 1985 roku, po pierwszomajowym pochodzie w Przechlewie, młodzieżowa organizacja ZSMP zaprosiła całą gminę na festyn do zakładu rolnego w Pakotulsku. Sprzedawano starocie, książki i sprzęt sportowy. Dzieci prowadziły teatrzyki lalkowe. Najlepsi w zawodach dostali nagrody, a dzieci cukierki. Zbierano też pieniądze na światowy festiwal młodzieży w Moskwie. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
+
+Na 2 marca 1986 roku zapowiedziano w Pakotulsku metę pieszego zlotu. Drużyny miały przyjść dziewięcioma trasami. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3571) Ile ich przyszło, nie wiemy.
+
 ### Bez pracy
 
 Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W Pakotulsku mówiono przede wszystkim o jednym. „Martwi nas brak pracy. Ludzie nie wiedzą, co mają ze sobą zrobić”, powiedziała mieszkanka. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
+
+### Ani jednej wygranej konkurencji
+
+We wrześniu 2005 roku dwanaście sołectw walczyło w Przechlewie w turnieju wsi. Zbierano na czas ziemniaki i sprawdzano, kto najwolniej pojedzie rowerem. Pakotulsko nie wygrało ani jednej konkurencji. W każdej było jednak w czołówce i zajęło pierwsze miejsce. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
+
+Trzy lata wcześniej chłopcy z Pakotulska skończyli piłkarską ligę sołectw na drugim miejscu, za [Szczytnem](https://adamzorib.github.io/szczytno/). Najlepszy strzelec całej ligi był z Pakotulska. Zdobył 53 gole. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404)
 
 ### Dziś
 
@@ -430,6 +450,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny ciężarówki. [54](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
+**25 VIII 1953** — Według strony internetowej odpoczywają tu kajakarze, wśród nich ksiądz Karol Wojtyła. [108](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/)
+
 **23 I 1956** — Dwa dęby zostają pomnikami przyrody. [55](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552)
 
 **19 III 1956** — Las z kormoranami zostaje rezerwatem. [72](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf)
@@ -448,7 +470,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1985** — Kierownik zakładu rolnego krytykuje zebrania. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320)
 
+**V 1985** — Festyn dla całej gminy w zakładzie rolnym. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
+
 **wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
+
+**IX 2005** — Pakotulsko wygrywa gminny turniej wsi. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
 
 ## Liczby, nazwy, osoby
 
@@ -931,6 +957,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Hamburger Fremdenblatt, 18 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4) · DE  
    s. 4: artykuł „Wanderappell der Kormorane”. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+108. [Stowarzyszenie Przyjaciół Koszalina, galeria „Ks. K. Wojtyła i kajaki”, 19 X 2010, z późniejszymi uzupełnieniami](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/) · PL  
+   Podpis zdjęcia: w stanicy w Pakotulsku kajakarze wypoczywali 25 sierpnia 1953 roku. — Opracowanie wtórne · odczyt XII 2026
+
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74565) · PL  
+   S. 6: „Rzeka imienia Karola Wojtyły”. Dni spływu za Gabrielą Czarnik: 24 sierpnia Nowa Brda, 25 jezioro Szczytno Wielkie, 26 Sąpolno. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Folder informacyjny gminy Przechlewo, bez daty, najwcześniej 2006 rok](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) · PL  
+   Pomniki przyrody: trzy dęby w Pakotulsku i głaz o obwodzie około 6 metrów. Pole biwakowe w Pakotulsku na zachodnim brzegu jeziora Szczytno. — Tekst z pliku PDF · odczyt XII 2026
+
+111. [Głos Koszaliński / Głos Słupski, 28 VIII 1973, nr 240 (6727)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73069) · PL  
+   S. 6: nauczycielka z Poznania wspomina obóz harcerski w Pakotulsku. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Głos Pomorza, 4–5 V 1985, nr 103 (10229)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390) · PL  
+   S. 11: festyn ZSMP w Zakładzie Rolnym Pakotulsko. — Tekst rozpoznany maszynowo · XII 2026
+
+113. [Głos Pomorza, 1 III 1986](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3571) · PL  
+   S. 11: zapowiedź zlotu „Szlakiem wyzwolenia” z metą w Pakotulsku. — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 VII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404) · PL  
+   S. 14: końcowa tabela ligi sołectw i najlepszy strzelec. — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958) · PL  
+   S. 14: „Walka o puchar i skrzynkę”, XVI Gminny Turniej Wsi. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
