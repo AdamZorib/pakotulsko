@@ -258,7 +258,7 @@ Stary baron umarł 1 grudnia 1916 roku, po długiej i ciężkiej chorobie. Mia
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 22 wpisy z miejscem Pagdanzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Jagdanzig. To 16 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 2 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1916 roku: Johann Buchholz, Sigismund von Borcke. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1916 roku: Johann Buchholz, Sigismund von Borcke. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Ferdinand Ramelow trafił na listy trzy razy, zawsze jako ranny: w kwietniu 1916, w styczniu i w październiku 1917 roku. [88](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
