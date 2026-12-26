@@ -204,7 +204,7 @@ Baron von der Goltz z Pakotulska w spisie z 1913 roku. Ktoś postawił przy 
 
 ### Jedenaścioro i szesnaścioro
 
-W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
+W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [47](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Dwa lata wcześniej nauczyciel Raddatz z Pakotulska kierował kołem pszczelarzy z [Przechlewa](https://adamzorib.github.io/przechlewo/). [84](https://archive.org/details/mab-15/page/n72)
 
 ### Do 150 marek za strzał
 
@@ -769,6 +769,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 83. [„Der Gesellige”, Grudziądz, nr 19, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 17 stycznia: wycinka prywatnych lasów — Odczyt ze skanu · XII 2026
+
+84. [„Märkische Bienenzeitung”, rocznik 15, 1925](https://archive.org/details/mab-15/page/n72) · DE  
+   S. 46: koła pszczelarzy w prowincji i ich przewodniczący, wśród nich nauczyciel Raddatz z Pakotulska — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
