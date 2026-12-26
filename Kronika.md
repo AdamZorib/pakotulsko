@@ -100,6 +100,10 @@ Redakcja poprosiła o więcej wiadomości. [14](https://www.digitale-sammlungen
 
 W grudniu 1849 roku sejm w Berlinie czytał skargę dziedzica von der Goltza. Podniesiono mu podatek z dwóch do czterech talarów, bo urząd uznał, że ma własny las Kaltfließ i płaci leśniczemu. Las był królewski. [16](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=496)
 
+### Inny sąd
+
+Sprawy sądowe z Pakotulska załatwiała kiedyś komisja sądowa w Czarnem. Spis ze stycznia 1862 roku podaje, że wieś przeszła do sądu powiatowego w [Człuchowie](https://adamzorib.github.io/czluchow/). Razem z nią przeszła sąsiednia Pokrzywnica, po niemiecku Kopriewe. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
+
 ## 1871–1918 · Baron, kowal i rozbita urna
 
 ### Dwór
@@ -262,7 +266,7 @@ Ochrona pomogła. W lipcu 1931 roku gazeta z Mannheimu pisała, że koło Prz
 
 ### Von Borcke i cudze długi
 
-Właściciel Pakotulska Joachim von Borcke miał też zajęcia poza majątkiem. W [Człuchowie](https://adamzorib.github.io/czluchow/) zamykano spółdzielnię, która kupowała i sprzedawała towary dla rolników. Borcke był jednym z dwóch ludzi, którzy mieli ją rozliczyć. Drugi to Wilhelm Wendt z [Ględowa](https://adamzorib.github.io/gledowo/). 6 lutego 1928 roku obaj wykazali przed sądem, że spółdzielnia nie ma z czego płacić. Tego dnia ogłoszono jej upadłość. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) W grudniu 1929 roku z długami nie radziła sobie spółka Johannamühle w [Czarnem](https://adamzorib.github.io/czarne/), do której należał [tamtejszy tartak](https://adamzorib.github.io/czarne/miasto/#zaklady47). Sąd powołał Borckego do komitetu, który pilnował spraw jej wierzycieli. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQRZ62NKGAGJPHOR47REDE34XEICIEZJ?issuepage=20)
+Właściciel Pakotulska Joachim von Borcke miał też zajęcia poza majątkiem. W Człuchowie zamykano spółdzielnię, która kupowała i sprzedawała towary dla rolników. Borcke był jednym z dwóch ludzi, którzy mieli ją rozliczyć. Drugi to Wilhelm Wendt z [Ględowa](https://adamzorib.github.io/gledowo/). 6 lutego 1928 roku obaj wykazali przed sądem, że spółdzielnia nie ma z czego płacić. Tego dnia ogłoszono jej upadłość. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19) W grudniu 1929 roku z długami nie radziła sobie spółka Johannamühle w [Czarnem](https://adamzorib.github.io/czarne/), do której należał [tamtejszy tartak](https://adamzorib.github.io/czarne/miasto/#zaklady47). Sąd powołał Borckego do komitetu, który pilnował spraw jej wierzycieli. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQRZ62NKGAGJPHOR47REDE34XEICIEZJ?issuepage=20)
 
 W maju 1934 roku gazeta urzędowa podała, że Borcke został zastępcą przewodniczącego związku mleczarskiego w Pile. Nie wybrali go rolnicy. Powołał go z Berlina szef centralnego związku mleczarskiego, w porozumieniu z nazistowskim przywódcą rolników w prowincji. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2XJGPWZQU5VS6CXELLYPTQZ7HIJQFZZX?issuepage=1)
 
@@ -381,6 +385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 II 1845** — List o ruinie kościoła i osiemdziesięcioletnim pastorze. [14](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52)
 
 **1852** — Kościół przechodzi pod opiekę pastora z Sąpolna. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+
+**I 1862** — Spis podaje, że wieś należy do sądu w Człuchowie. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
 
 **25 III 1886** — Kreß i Kühn ratują małżeństwo, pod którym pękł lód. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
@@ -998,6 +1004,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 12 V 1934](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2XJGPWZQU5VS6CXELLYPTQZ7HIJQFZZX?issuepage=1) · DE  
    S. 1: powołanie władz związków mleczarskich, Joachim von Borcke z Pakotulska zastępcą przewodniczącego w Pile. — Odczyt ze skanu · XII 2026
+
+119. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
+   spis miejscowości, które przeszły do innych sądów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
