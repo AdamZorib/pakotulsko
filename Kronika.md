@@ -1007,7 +1007,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 10: lista zmarłych: Albertine von der Goltz. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 106. [Neue Mannheimer Zeitung, 21 VII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2) · DE  
-   s. 2: artykuł o krajobrazach pogranicza — Tekst rozpoznany maszynowo · XII 2026
+   s. 2: artykuł o krajobrazach pogranicza — Odczyt ze skanu · XII 2026
 
 107. [Hamburger Fremdenblatt, 18 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4) · DE  
    s. 4: artykuł „Wanderappell der Kormorane”. Skan obejrzany — Odczyt ze skanu · XII 2026
