@@ -958,7 +958,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 5: artykuł o ochronie zabytków przyrody. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 103. [Kölner Lokal-Anzeiger, 12 I 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WSBXXRCJFGOQL63YQJHIG7H4V4DLV34G?issuepage=7) · DE  
-   s. 7: premie za kormorany w Prusach Zachodnich i ich zniesienie — Tekst rozpoznany maszynowo · XII 2026
+   s. 7: premie za kormorany w Prusach Zachodnich i ich zniesienie — Odczyt ze skanu · XII 2026
 
 104. [Deutsche Tageszeitung (Berlin), 3 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8) · DE  
    s. 8: nekrolog barona von der Goltz. Skan obejrzany — Odczyt ze skanu · XII 2026
