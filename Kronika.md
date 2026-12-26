@@ -194,7 +194,7 @@ Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobn
 
 ![„Piąty właściciel”](assets/u_kopriwe1913.webp)
 
-Wiadomość z Przechlewa z 18 grudnia 1913 roku. Druk na końcu słowa Kopriwe trochę się zatarł. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
+Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
 ### Złote gody i wojna
 
