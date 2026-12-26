@@ -218,6 +218,16 @@ Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/d
 
 Książka adresowa z 1903 roku podaje, co było w majątku. Miał 1169 hektarów. Pola i ogrody zajmowały 545 hektarów, las 499, jeziora i inne wody 73, a łąki 37. Było tu 46 koni, 162 sztuki bydła, w tym 94 krowy, a do tego 459 owiec i 31 świń. Na pocztę do Przechlewa było trzy i pół kilometra. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
+### Nauczycielka dla wnuczki
+
+W czerwcu 1905 roku baronowa von der Goltz szukała przez berlińską gazetę nauczycielki domowej dla dwunastoletniej wnuczki. Miała to być ewangeliczka, po egzaminie i muzykalna. Praca czekała od 1 sierpnia. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10)
+
+![Baronowa szuka nauczycielki](assets/u_erzieherin1905.webp)
+
+Ogłoszenie z 4 czerwca 1905 roku. „Pagdanzig bei Prechlau” to Pakotulsko koło Przechlewa. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10)
+
+Ponad dwadzieścia lat wcześniej ktoś z Pakotulska sam szukał takiej pracy. W październiku 1884 roku ogłosiła się przedszkolanka po egzaminie. Chciała zacząć od nowego roku. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZK56HW7635OADJOV2WWOTWJ7ZOWIZW?issuepage=8) Nazwiska nie podała, więc nie wiemy, kto to był.
+
 ### Dwa razy drożej
 
 Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Tak samo nazywali się dziedzice [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
@@ -344,6 +354,12 @@ W maju 1985 roku, po pierwszomajowym pochodzie w Przechlewie, młodzieżowa o
 
 Na 2 marca 1986 roku zapowiedziano w Pakotulsku metę pieszego zlotu. Drużyny miały przyjść dziewięcioma trasami. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3571) Ile ich przyszło, nie wiemy.
 
+### Kamień w pokrzywach
+
+W sobotę 5 sierpnia 2000 roku siedemnastolatek z Pakotulska pojechał z bratem na wycieczkę rowerową. W pokrzywach zobaczyli coś dużego i białego. „Początkowo myślałem, że to kamień”, opowiadał gazecie. Była to purchawka. Ważyła ponad osiem kilogramów. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
+
+Tego samego dnia inny mieszkaniec wsi znalazł prawdziwka. Gazeta podała, że ważył 1,1 kilograma, ale przy zdjęciu napisała, że ponad dwa. Chwilę wcześniej widział jeszcze większego. Nie wziął go, bo był robaczywy. Potem żałował, że go zniszczył. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
+
 ### Bez pracy
 
 Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W Pakotulsku mówiono przede wszystkim o jednym. „Martwi nas brak pracy. Ludzie nie wiedzą, co mają ze sobą zrobić”, powiedziała mieszkanka. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
@@ -353,6 +369,12 @@ Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W P
 We wrześniu 2005 roku dwanaście sołectw walczyło w Przechlewie w turnieju wsi. Zbierano na czas ziemniaki i sprawdzano, kto najwolniej pojedzie rowerem. Pakotulsko nie wygrało ani jednej konkurencji. W każdej było jednak w czołówce i zajęło pierwsze miejsce. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
 
 Trzy lata wcześniej chłopcy z Pakotulska skończyli piłkarską ligę sołectw na drugim miejscu, za [Szczytnem](https://adamzorib.github.io/szczytno/). Najlepszy strzelec całej ligi był z Pakotulska. Zdobył 53 gole. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67404)
+
+### Huk na polu
+
+Jesienią 2008 roku hodowca bydła z Pakotulska odstraszał dziki i jelenie armatką gazową. Mówił, że nie ma wyjścia. W tamtym roku zwierzęta zniszczyły mu uprawy warte 50 tysięcy złotych. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
+
+Huk słychać było aż w [Przechlewie](https://adamzorib.github.io/przechlewo/). Ludzie z ulicy Młyńskiej skarżyli się, że nie mogą spać, a psy ze strachu ujadają do późna. Jeden zapowiadał skargę do wójta. Myśliwy z czterdziestoletnim stażem mówił, że zniknęły dzikie kaczki. Jego zdaniem kilkanaście lat wcześniej podobny huk wypłoszył stąd kormorany. W rezerwacie nie było ich jednak już w 1984 roku. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w) Łowczy ze Słupska był innego zdania. Widział stado żurawi, które po takim wystrzale „ani drgnęło”. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) Kto miał rację, nie wiemy.
 
 ### Dziś
 
@@ -436,6 +458,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **II 1905** — Gazeta chwali dziedzica za ochronę kormoranów. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
+**VI 1905** — Baronowa szuka nauczycielki dla wnuczki. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10)
+
 **26 III 1912** — Złote gody baronostwa. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
 
 **1913** — Albrecht von der Goltz w spisie milionerów. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
@@ -495,6 +519,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
 **IX 2005** — Pakotulsko wygrywa gminny turniej wsi. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
+
+**X 2008** — Gazeta o armatce, która odstrasza dziki. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
 
 ## Liczby, nazwy, osoby
 
@@ -1016,6 +1042,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
    S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
+
+121. [Norddeutsche Allgemeine Zeitung, 7 X 1884](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZK56HW7635OADJOV2WWOTWJ7ZOWIZW?issuepage=8) · DE  
+   S. 8: przedszkolanka z egzaminem szuka posady. Adres: „Pagdanzig b. Prechlau”. — Odczyt ze skanu · XII 2026
+
+122. [Norddeutsche Allgemeine Zeitung, 4 VI 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10) · DE  
+   S. 10: baronowa von der Goltz szuka nauczycielki dla wnuczki. — Odczyt ze skanu · XII 2026
+
+123. [„Dziennik Człuchowski”, nr 25, 11 VIII 2000](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875) · PL  
+   „Rekordowa sobota”: prawdziwek 1,1 kg i purchawka ponad 8 kg. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [„Dziennik Człuchowski”, 17 X 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) · PL  
+   „Będzie wojna z armatką”: huk na polu hodowcy z Pakotulska. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
