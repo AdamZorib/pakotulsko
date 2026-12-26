@@ -236,7 +236,7 @@ Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobn
 
 Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
-Na tym się nie skończyło. W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
+Na tym się nie skończyło. W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Jesienią 1918 roku w Pokrzywnicy polował pan Wenke. W dziesięć dni zastrzelił dziewięć jeleni. Gazeta napisała o tym na początku listopada. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) Czy był nowym właścicielem, nie wiemy.
 
 W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomysł Ottona Blocka z Pokrzywnicy. Było to zabezpieczenie do zamknięcia butelki. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) Kim był Block, nie wiemy.
 
@@ -1071,6 +1071,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 127. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
    Wiadomość z Człuchowa z 11 grudnia: handel majątkami w powiecie. — Odczyt ze skanu · XII 2026
+
+128. [„Die Presse”, Toruń, nr 260, listopad 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) · DE  
+   Wiadomość z Człuchowa z 2 listopada: „Großes Jagdglück”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
