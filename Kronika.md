@@ -148,7 +148,7 @@ W styczniu 1891 roku gazeta pisała, że w powiecie człuchowskim znikają pr
 
 Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
-W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
+W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up) W wykazie z listopada 1900 roku Pakotulsko ma już własną szkołę, ewangelicką, z jedną posadą nauczyciela. [88](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
 ![„Piękny przykład”](assets/zgoda1891.webp)
 
@@ -801,6 +801,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 22 wpisy z miejscem Pagdanzig, Kreis Schlochau, 16 różnych nazwisk z imieniem, 2 ze słowem „tot”. Także z przekręconą nazwą, na przykład Jagdanzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+88. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 484, powiat Schlochau, nr 94: Pagdanzig, wyznanie ewangelickie, jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
