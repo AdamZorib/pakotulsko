@@ -128,7 +128,7 @@ Latem 1889 roku śmierć przyszła do folwarku. 9 czerwca dworski byk rzucił s
 
 ### Siedemdziesiąt czapli
 
-W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) Latem 1893 roku padło siedemdziesiąt czapli i dwadzieścia pięć kormoranów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
+W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) A jeszcze rok wcześniej, w pierwszą niedzielę lipca 1888 roku, niszczono gniazda i zabijano młode czaple. Gazeta napisała, że podobno padło ich 150. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5) Latem 1893 roku padło siedemdziesiąt czapli i dwadzieścia pięć kormoranów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
 
 Kormoranów mimo to przybywało. W 1894 roku na polowaniach padło ich osiemdziesiąt, a do tego 120 czapli. Gazeta nazwała je „bardzo szkodliwymi rabusiami ryb”. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_176_247428/page/n5) Wiosną następnego roku przyleciało ich tyle, że wiele przepędzono strzałami, zanim zaczęły wysiadywać jaja. W samym lipcu zabito 85. Gazeta z Grudziądza zapowiedziała: „W przyszłym roku zamierza się je całkowicie wytępić”. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
@@ -139,6 +139,8 @@ Gazeta z Grudziądza, sierpień 1895 roku. W szóstym wierszu zapowiedź wyt�
 Prawie się udało. Pod koniec kwietnia 1897 roku gazeta napisała, że kormorany są w dużej mierze wytępione. Czapli było za to znowu kilkaset. Na razie do nich nie strzelano. Czekano, aż młode nauczą się latać, bo wtedy miało być „piękne polowanie”. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
 
 Kormorany jednak przetrwały. Trzydzieści lat później w tym samym lesie nie wolno było do nich strzelać. [49](https://archive.org/details/fiz-32)
+
+Jeszcze w 1904 roku w Prusach Zachodnich płacono 75 fenigów za zabitego kormorana i trzy marki za zniszczone gniazdo. Później profesor Conwentz z Gdańska ostrzegł, że ptak może zniknąć z północnych Niemiec, i nagrody zniesiono. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WSBXXRCJFGOQL63YQJHIG7H4V4DLV34G?issuepage=7) Już w lutym 1905 roku berlińska gazeta stawiała dziedzica Pakotulska za wzór. Zachował w swoich lasach jedyną kolonię kormoranów w szerokiej okolicy. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
 ### Jedyny las, który zostanie
 
@@ -196,6 +198,10 @@ Jesienią tego samego roku, 28 listopada rano, spłonął dom robotników. Stara
 
 Wiadomość o pożarze z 28 listopada 1897 roku. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
+### Ptak za ptaka
+
+W grudniu 1898 roku J. Marunde z Pakotulska dał do berlińskiej gazety ogłoszenie o zamianie. Miał wypchaną markaczkę, czarną morską kaczkę, „bardzo rzadkiego ptaka”. Chciał za nią dobrze śpiewającego kanarka. Miał też trzy pułapki, w tym jedną na kuny. Za nie chciał strzelbę albo rogi saren i jeleni. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WIF2XN6ZMIKXNQ76V3PKHUV5ESZTGW7?issuepage=11) Kto to był i czy ktoś się zamienił, nie wiemy.
+
 ### Fałszywa wiadomość
 
 Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
@@ -230,6 +236,8 @@ W 1913 roku wydano książkę ze spisem milionerów Prus Wschodnich i Zachodn
 
 Baron von der Goltz z Pakotulska w spisie z 1913 roku. Ktoś postawił przy nim krzyżyk ołówkiem. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
+Stary baron umarł 1 grudnia 1916 roku, po długiej i ciężkiej chorobie. Miał osiemdziesiąt i pół roku. Żona napisała w nekrologu „Albert”, nie Albrecht. Pogrzeb wyznaczono na poniedziałek 4 grudnia, prosto z domu. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8) Albertine umarła na początku 1925 roku albo krótko przedtem. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQ5Z6QEZAJOLY3MGI6JNX6MXK4JAFK2K?issuepage=10)
+
 ### Listy strat
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 22 wpisy z miejscem Pagdanzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Jagdanzig. To 16 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 2 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
@@ -250,6 +258,8 @@ Kormorany stały się w Niemczech rzadkie. W maju 1912 roku gazeta pisała, �
 
 W maju 1927 roku prezes rejencji w Pile zakazał strzelania do kormoranów pod Pakotulskiem. 26 października 1928 roku wydał nowe, podobne rozporządzenie. Kara wynosiła do 150 marek. Do kolonii nie wolno było wejść bez pisemnej zgody dziedzica. On sam mógł strzelać, ale tylko tyle, żeby kolonia przetrwała. [49](https://archive.org/details/fiz-32)
 
+Ochrona pomogła. W lipcu 1931 roku gazeta z Mannheimu pisała, że koło Przechlewa żyją „ostatnie kormorany Niemiec”. Było ich już tyle, że co roku wolno było zastrzelić sześćdziesiąt. Inaczej niszczyły drzewa i wyjadały za dużo ryb. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2)
+
 ### Tysiąc kilometrów
 
 W maju 1933 roku człowiek o nazwisku Stadie zakładał w Pakotulsku kormoranom obrączki z numerami stacji ptaków w Rossitten na Mierzei Kurońskiej. Ptak numer 32299 dostał swoją 28 maja. Trzy miesiące później znaleziono go tysiąc kilometrów stąd, w mieście, które dziś nazywa się Zrenjanin i leży w Serbii. Numer 38739 dotarł w te same strony. Znaleziono go tydzień przed Bożym Narodzeniem. [68](https://archive.org/details/aquila5158194451magy/page/n365)
@@ -259,6 +269,8 @@ Rok wcześniej obrączkę dostała tu czapla. Pierwszego grudnia znaleziono ją 
 ### Buki z gniazdami
 
 W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera się do wycięcia buków z gniazdami. [51](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS094804_1936_024) Dwa lata później niemiecki kalendarz zapewniał, że von Borcke chroni ptaki od dziesięcioleci. Opisał też las: stromy brzeg Brdy tuż przed jeziorem, smukłe buki, a na nich gniazda. Żyły tam również dudki, kanie rude i dzięcioły czarne. Co roku przychodziło wielu wędrowców, ale do kolonii wolno było wejść tylko za zgodą dziedzica. [50](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574/page/n102/mode/1up)
+
+18 sierpnia 1939 roku gazeta z Hamburga napisała, że największa i najlepiej chroniona kolonia kormoranów w Niemczech jest chyba w Pakotulsku. Na bukach wysokich jak domy było około stu gniazd i dwieście dorosłych ptaków. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4)
 
 O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zajęła radziecka 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
 
@@ -346,6 +358,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 III 1886** — Kreß i Kühn ratują małżeństwo, pod którym pękł lód. [23](https://archive.org/details/pbc.gda.pl.Nr_021_75748/page/n3/mode/1up)
 
+**1 VII 1888** — Ludzie niszczą gniazda czapli. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5)
+
 **XI 1888** — Konrad von der Goltz ginie w wyścigu konnym. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
 
 **9 VI 1889** — Dworski byk zabija pasterza Flehmera. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
@@ -378,9 +392,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 XI 1897** — W pożarze ginie stara kobieta. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
+**XII 1898** — J. Marunde chce zamienić wypchaną kaczkę na kanarka. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WIF2XN6ZMIKXNQ76V3PKHUV5ESZTGW7?issuepage=11)
+
 **30 VIII 1899** — Gazeta prostuje: młody baron żyje. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 **1903** — Majątek ma 1169 hektarów i 459 owiec. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
+
+**II 1905** — Gazeta chwali dziedzica za ochronę kormoranów. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
 **26 III 1912** — Złote gody baronostwa. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
 
@@ -392,13 +410,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
+**1 XII 1916** — Umiera stary baron von der Goltz. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8)
+
 **1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 **9 V 1927** — Przepis o ochronie kormoranów. Rok później zastąpił go nowy. [49](https://archive.org/details/fiz-32)
 
 **26 X 1928** — Nowy zakaz strzelania do kormoranów. [49](https://archive.org/details/fiz-32)
 
+**VII 1931** — Gazeta: co roku wolno zastrzelić 60 kormoranów. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2)
+
 **28 V 1933** — Kormoran dostaje obrączkę numer 32299. [68](https://archive.org/details/aquila5158194451magy/page/n365)
+
+**VIII 1939** — Około stu gniazd kormoranów. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4)
 
 **27 II 1945** — Wieś zajmuje 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -883,6 +907,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Die Presse”, Toruń, nr 306, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) · DE  
    Wykaz zarejestrowanych pomysłów: Otto Block, Kopriewe — Odczyt ze skanu · XII 2026
+
+100. [Königsberger Hartungsche Zeitung, 6 VII 1888](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5) · DE  
+   s. 5: tępienie czapli w lesie Pakotulska. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+101. [Berliner Morgen-Zeitung, 2 XII 1898, dodatek](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WIF2XN6ZMIKXNQ76V3PKHUV5ESZTGW7?issuepage=11) · DE  
+   s. 11: ogłoszenie J. Marundego o zamianie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+102. [Deutsche Tageszeitung (Berlin), 3 II 1905](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5) · DE  
+   s. 5: artykuł o ochronie zabytków przyrody. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+103. [Kölner Lokal-Anzeiger, 12 I 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WSBXXRCJFGOQL63YQJHIG7H4V4DLV34G?issuepage=7) · DE  
+   s. 7: premie za kormorany w Prusach Zachodnich i ich zniesienie — Tekst rozpoznany maszynowo · XII 2026
+
+104. [Deutsche Tageszeitung (Berlin), 3 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8) · DE  
+   s. 8: nekrolog barona von der Goltz. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+105. [Berliner Börsen-Zeitung, 5 II 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQ5Z6QEZAJOLY3MGI6JNX6MXK4JAFK2K?issuepage=10) · DE  
+   s. 10: lista zmarłych: Albertine von der Goltz. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+106. [Neue Mannheimer Zeitung, 21 VII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2) · DE  
+   s. 2: artykuł o krajobrazach pogranicza — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Hamburger Fremdenblatt, 18 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4) · DE  
+   s. 4: artykuł „Wanderappell der Kormorane”. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
