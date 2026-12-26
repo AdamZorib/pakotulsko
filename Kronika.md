@@ -208,6 +208,14 @@ W 1913 roku wydano książkę ze spisem milionerów Prus Wschodnich i Zachodn
 
 Baron von der Goltz z Pakotulska w spisie z 1913 roku. Ktoś postawił przy nim krzyżyk ołówkiem. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 22 wpisy z miejscem Pagdanzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Jagdanzig. To 16 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 2 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [87](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1916 roku: Johann Buchholz, Sigismund von Borcke. [87](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Ferdinand Ramelow trafił na listy trzy razy, zawsze jako ranny: w kwietniu 1916, w styczniu i w październiku 1917 roku. [87](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Las pod ochroną
 
 ### Jedenaścioro i szesnaścioro
@@ -339,6 +347,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1913** — Albrecht von der Goltz w spisie milionerów. [70](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
 **XII 1913** — Pokrzywnica ma piątego właściciela w sześć lat. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
+
+**1914–1919** — Listy strat z wojny. Przy 2 nazwiskach słowo „nie żyje”. [87](https://doi.org/10.5281/zenodo.18330751)
 
 **26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [46](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
@@ -788,6 +798,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 86. [„Die Presse”, Toruń, nr 298, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) · DE  
    Wiadomość z Przechlewa z 18 grudnia: ceny majątków rosną — Odczyt ze skanu · XII 2026
+
+87. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 22 wpisy z miejscem Pagdanzig, Kreis Schlochau, 16 różnych nazwisk z imieniem, 2 ze słowem „tot”. Także z przekręconą nazwą, na przykład Jagdanzig. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
