@@ -102,7 +102,7 @@ W grudniu 1849 roku sejm w Berlinie czytał skargę dziedzica von der Goltza.
 
 ### Inny sąd
 
-Sprawy sądowe z Pakotulska załatwiała kiedyś komisja sądowa w Czarnem. Spis ze stycznia 1862 roku podaje, że wieś przeszła do sądu powiatowego w [Człuchowie](https://adamzorib.github.io/czluchow/). Razem z nią przeszła sąsiednia Pokrzywnica, po niemiecku Kopriewe. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
+Sprawy sądowe z Pakotulska załatwiała kiedyś komisja sądowa w Czarnem. Spis ze stycznia 1862 roku podaje, że wieś przeszła do sądu powiatowego w Człuchowie. Razem z nią przeszła sąsiednia Pokrzywnica, po niemiecku Kopriewe. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6)
 
 ## 1871–1918 · Baron, kowal i rozbita urna
 
@@ -235,6 +235,8 @@ Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobn
 ![„Piąty właściciel”](assets/u_kopriwe1913.webp)
 
 Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
+
+Na tym się nie skończyło. W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1)
 
 W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomysł Ottona Blocka z Pokrzywnicy. Było to zabezpieczenie do zamknięcia butelki. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) Kim był Block, nie wiemy.
 
@@ -1066,6 +1068,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 126. [Głos Pomorza, 16 V 1989, nr 114 (11454)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993) · PL  
    S. 3: lista kandydatów na posłów, mandat nr 347. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) · DE  
+   Wiadomość z Człuchowa z 11 grudnia: handel majątkami w powiecie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
