@@ -216,6 +216,8 @@ Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobn
 
 Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
+W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomysł Ottona Blocka z Pokrzywnicy. Było to zabezpieczenie do zamknięcia butelki. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) Kim był Block, nie wiemy.
+
 ### Złote gody i wojna
 
 26 marca 1912 roku baronostwo obchodzili złote gody. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
@@ -878,6 +880,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 98. [„Głos Koszaliński”, nr 22, 22 I 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188) · PL  
    Wyniki konkursu dla członków rodzin pracowników PGR za 1969 rok — Tekst rozpoznany maszynowo · XII 2026
+
+99. [„Die Presse”, Toruń, nr 306, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) · DE  
+   Wykaz zarejestrowanych pomysłów: Otto Block, Kopriewe — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
