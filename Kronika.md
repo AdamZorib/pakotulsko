@@ -270,6 +270,10 @@ Właściciel Pakotulska Joachim von Borcke miał też zajęcia poza majątkiem. 
 
 W maju 1934 roku gazeta urzędowa podała, że Borcke został zastępcą przewodniczącego związku mleczarskiego w Pile. Nie wybrali go rolnicy. Powołał go z Berlina szef centralnego związku mleczarskiego, w porozumieniu z nazistowskim przywódcą rolników w prowincji. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/2XJGPWZQU5VS6CXELLYPTQZ7HIJQFZZX?issuepage=1)
 
+### W pasie granicznym
+
+Po pierwszej wojnie granica z Polską biegła niedaleko. Wzdłuż niej ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała jego skraj. Szedł drogą z [Bielska](https://adamzorib.github.io/bielsko/#granica1930) przez Pakotulsko do szosy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) do Przechlewa. Wieś leżała w pasie, tuż przy linii. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
+
 ### Tysiąc kilometrów
 
 W maju 1933 roku człowiek o nazwisku Stadie zakładał w Pakotulsku kormoranom obrączki z numerami stacji ptaków w Rossitten na Mierzei Kurońskiej. Ptak numer 32299 dostał swoją 28 maja. Trzy miesiące później znaleziono go tysiąc kilometrów stąd, w mieście, które dziś nazywa się Zrenjanin i leży w Serbii. Numer 38739 dotarł w te same strony. Znaleziono go tydzień przed Bożym Narodzeniem. [68](https://archive.org/details/aquila5158194451magy/page/n365)
@@ -451,6 +455,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 II 1928** — Joachim von Borcke zgłasza niewypłacalność spółdzielni rolniczej z Człuchowa. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QX34SNYA5DUON54UZ7Y543ZY27ICZAS3?issuepage=19)
 
 **26 X 1928** — Nowy zakaz strzelania do kormoranów. [49](https://archive.org/details/fiz-32)
+
+**VII 1930** — Pakotulsko w pasie granicznym. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
 **VII 1931** — Gazeta: co roku wolno zastrzelić 60 kormoranów. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3ZPAGPRIF5ERW6ZOQWN5NB74EYE6CTOS?issuepage=2)
 
@@ -1007,6 +1013,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 119. [Justiz-Ministerialblatt, 3 I 1862](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NHN37U4LRRS6RBIF7KHUOKGAIC4KWUFD?issuepage=6) · DE  
    spis miejscowości, które przeszły do innych sądów — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 22 VII 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1) · DE  
+   S. 1: przebieg linii zamykającej celny pas graniczny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
