@@ -6,7 +6,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Pakotulsko leży nad północnym końcem Jeziora Szczytno, tam gdzie wpada do niego Brda. [65](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2269_Foerstenau_1935.jpg) Do 1945 roku wieś nazywała się Pagdanzig. [53](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Przez większość swoich dziejów była po prostu dworem z kilkunastoma domami.
 
-### Osiem łanów, których nie było
+### Pierwsza wzmianka o wsi
 
 Sędzia Dobrowoj miał obiecane osiem [łanów](https://adamzorib.github.io/czarne/slownik.html#lan) „koło dóbr zwanych Packetilcz”. Nie dostał ich. 22 kwietnia 1352 roku komtur Ludolf Hake dał jego synom, Piotrowi i Maciejowi, tylko dwa łany, i to gdzie indziej, w [Polnicy](https://adamzorib.github.io/polnica/). [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W taki sposób, przy okazji cudzej sprawy, Pakotulsko pierwszy raz trafiło na papier.
 
@@ -16,11 +16,11 @@ Dokument dla synów sędziego Dobrowoja, po łacinie, w druku z 1921 roku. Na
 
 W niektórych opracowaniach czytamy o wzmiance z 1325 roku. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) Takiego dokumentu nie znaleźliśmy. Najpewniej ktoś kiedyś przestawił cyfry.
 
-### Pakindanczk
+### Zakaz łowienia ryb
 
 W 1377 roku zakon odnowił przywilej [Przechlewa](https://adamzorib.github.io/przechlewo/). Tamtejszy sołtys, Heyne Carbow, mógł łowić ryby na własny stół, w jeziorach tej wsi. Był jeden wyjątek: jezioro „Pakindanczk”. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Tak przynajmniej rozumiemy stare słowo „sundir”. To najpewniej wody przy Pakotulsku. Kto miał z nich korzystać, tutaj nie napisano.
 
-### Jadwiga
+### Konarscy i Schumanowie
 
 W XV wieku wieś miał Maciej Schuman albo Aleksander Konarski. Tak podawał rodowód Schumanów, który powtórzył historyk Konstanty Kościński. Jadwiga, córka Konarskiego, była żoną Schumana. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
@@ -30,7 +30,7 @@ Początek rozdziału o Pakotulsku w książce Konstantego Kościńskiego o Pr
 
 ## 1454–1772 · Ogień, posag i czary
 
-### Z gołą głową
+### Przysięga w sprawie piwa
 
 W listopadzie 1536 roku dwaj ludzie z Pakotulska, Greger Brodde i Michel Liße, stanęli przed sądem w Chojnicach. Wyciągnęli ręce, podnieśli palce i odkryli głowy. Przysięgli, że karczmarz z Przechlewa od dawna ma prawo warzyć i sprzedawać piwo. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -44,7 +44,7 @@ Hrabia Ludwig Christoph von Eberstein z Nowogardu na Pomorzu siedział w aresz
 
 Potem chciał je sprzedać. Umówił się z Heinrichem von der Goltz na 18 000 złotych, ale umowa upadła. W końcu majątek kupił rotmistrz Egidius Kleist. [6](https://www.digitale-sammlungen.de/de/view/bsb11182538?page=597) Kiedy to było, źródło nie mówi.
 
-W 1648 roku podatek płacił stąd „Graff”. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Po niemiecku to słowo znaczy „hrabia”. Może to więc wcale nie było nazwisko, tylko ślad po Ebersteinie. Pięć lat później czterech tutejszych chłopów dawało księdzu w [Szczytnie](https://adamzorib.github.io/szczytno/) po pół korca żyta i tyle samo owsa. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+W 1648 roku podatek płacił stąd „Graff”. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) Po niemiecku to słowo znaczy „hrabia”. Może to więc wcale nie było nazwisko, tylko ślad po Ebersteinie. W 1653 roku czterech tutejszych chłopów dawało księdzu w [Szczytnie](https://adamzorib.github.io/szczytno/) po pół korca żyta i tyle samo owsa. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 ### Próba wody
 
@@ -72,7 +72,7 @@ Jan Daniel Höpfner był kupcem z Darłowa. Dobra szlacheckie mógł wtedy kupi
 
 Ewangelicy z okolicy mieli daleko do kościoła. Według kroniki kościołów z 1890 roku kupiec urządził im w 1788 roku salę do modlitwy w dworskim browarze. Nabożeństwo było co cztery tygodnie. Kupiec podarował im też dzwon. Był to ten, którym zwoływano chłopów na [pańszczyznę](https://adamzorib.github.io/czarne/slownik.html#folwark). [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812) Według Kościńskiego kupiec był już wtedy bankrutem. Albo któraś data jest zła, albo mimo długów siedział jeszcze we dworze.
 
-### Żeby obcy nie przychodzili
+### Mały kościół
 
 Następny dziedzic zbudował prawdziwy kościół, w 1798 roku. Był mały, a ludzi przychodziło bardzo dużo. Syn dziedzica znalazł na to sposób. Przy remoncie celowo kościół zmniejszył, „żeby powstrzymać napływ obcych”. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -98,6 +98,8 @@ Początek artykułu „Gmina ewangelicka w Pagdanzig”. [14](https://www.digit
 
 Redakcja poprosiła o więcej wiadomości. [14](https://www.digitale-sammlungen.de/de/view/bsb10483870?page=52) Autora nie znamy i nikt inny go nie potwierdził. Mógł przesadzać, bo chciał wyprosić pomoc. Kościół należał wtedy do pastora z [Olszanowa](https://adamzorib.github.io/olszanowo/), a od 1852 roku do pastora z [Sąpolna](https://adamzorib.github.io/sapolno/). [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
+### Podatek za las
+
 W grudniu 1849 roku sejm w Berlinie czytał skargę dziedzica von der Goltza. Podniesiono mu podatek z dwóch do czterech talarów, bo urząd uznał, że ma własny las Kaltfließ i płaci leśniczemu. Las był królewski. [16](https://www.digitale-sammlungen.de/de/view/bsb10517735?page=496)
 
 ### Inny sąd
@@ -122,17 +124,19 @@ Ogłoszenie w dzienniku urzędowym rejencji. [23](https://archive.org/details/p
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 25 sierpnia był w Pakotulsku i badał wielkie jezioro na południe od wsi. Na wyspie porośniętej drzewami, tej najdalej na południe, znalazł fiołek przedziwny. Na drugiej wyspie, przy odpływie, rosły driakwie. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=102)
 
-### Wyścig
+### Śmierć dwóch synów barona
 
 Konrad, syn barona, był porucznikiem huzarów w Słupsku. W listopadzie 1888 roku jechał w wyścigu konnym, spadł i po kilku godzinach zmarł. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325) Miał 24 lata. Szkolny wykaz z 1907 roku podaje inny dzień, 9 kwietnia, ale gazeta pisała o tym jak o nowej wiadomości 12 listopada. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
 
 Jego młodszy brat, Ernst Leo Sigismund, zdał maturę w Szczecinku w 1891 roku. Też został oficerem. Umarł w Bydgoszczy 1 marca 1893 roku. Miał dwadzieścia trzy lata. [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n58)
 
-Latem 1889 roku śmierć przyszła do folwarku. 9 czerwca dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
+### Byk na folwarku
 
-### Siedemdziesiąt czapli
+9 czerwca 1889 roku dworski byk rzucił się na pasterza Flehmera. Pasterz padł martwy na polu. Zostawił żonę i kilkoro małych dzieci. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
-W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Rok wcześniej też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) A jeszcze rok wcześniej, w pierwszą niedzielę lipca 1888 roku, niszczono gniazda i zabijano młode czaple. Gazeta napisała, że podobno padło ich 150. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5) Latem 1893 roku padło siedemdziesiąt czapli i dwadzieścia pięć kormoranów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
+### Polowania na czaple i kormorany
+
+W starym lesie bukowym gnieździły się czaple i kormorany, ptaki, które żyją z ryb. Baron urządzał na nie polowania. W pierwszą niedzielę lipca 1888 roku niszczono gniazda i zabijano młode czaple. Gazeta napisała, że podobno padło ich 150. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5) Rok później też polowano. [28](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_147_154361) W niedzielę 22 czerwca 1890 roku zabito około siedemdziesięciu czapli i trzydziestu kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973) Latem 1893 roku padło siedemdziesiąt czapli i dwadzieścia pięć kormoranów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
 
 Kormoranów mimo to przybywało. W 1894 roku na polowaniach padło ich osiemdziesiąt, a do tego 120 czapli. Gazeta nazwała je „bardzo szkodliwymi rabusiami ryb”. [69](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_176_247428/page/n5) Wiosną następnego roku przyleciało ich tyle, że wiele przepędzono strzałami, zanim zaczęły wysiadywać jaja. W samym lipcu zabito 85. Gazeta z Grudziądza zapowiedziała: „W przyszłym roku zamierza się je całkowicie wytępić”. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
@@ -140,11 +144,11 @@ Kormoranów mimo to przybywało. W 1894 roku na polowaniach padło ich osiemdz
 
 Gazeta z Grudziądza, sierpień 1895 roku. W szóstym wierszu zapowiedź wytępienia kormoranów. [70](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_195_257482/page/n4)
 
-Prawie się udało. Pod koniec kwietnia 1897 roku gazeta napisała, że kormorany są w dużej mierze wytępione. Czapli było za to znowu kilkaset. Na razie do nich nie strzelano. Czekano, aż młode nauczą się latać, bo wtedy miało być „piękne polowanie”. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
+Pod koniec kwietnia 1897 roku gazeta napisała, że kormorany są w dużej mierze wytępione. Czapli było za to znowu kilkaset. Na razie do nich nie strzelano. Czekano, aż młode nauczą się latać, bo wtedy miało być „piękne polowanie”. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
 
-Kormorany jednak przetrwały. Trzydzieści lat później w tym samym lesie nie wolno było do nich strzelać. [49](https://archive.org/details/fiz-32)
+Kormorany jednak przetrwały, choć jeszcze w 1904 roku w Prusach Zachodnich płacono 75 fenigów za zabitego ptaka i trzy marki za zniszczone gniazdo. Potem profesor Conwentz z Gdańska ostrzegł, że kormoran może zniknąć z północnych Niemiec, i nagrody zniesiono. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WSBXXRCJFGOQL63YQJHIG7H4V4DLV34G?issuepage=7) W 1927 roku w tutejszym lesie zakazano do nich strzelać. [49](https://archive.org/details/fiz-32)
 
-Jeszcze w 1904 roku w Prusach Zachodnich płacono 75 fenigów za zabitego kormorana i trzy marki za zniszczone gniazdo. Później profesor Conwentz z Gdańska ostrzegł, że ptak może zniknąć z północnych Niemiec, i nagrody zniesiono. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WSBXXRCJFGOQL63YQJHIG7H4V4DLV34G?issuepage=7) Już w lutym 1905 roku berlińska gazeta stawiała dziedzica Pakotulska za wzór. Zachował w swoich lasach jedyną kolonię kormoranów w szerokiej okolicy. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
+Dziedzica Pakotulska chwalono wcześniej. W lutym 1905 roku berlińska gazeta stawiała go za wzór. Zachował w swoich lasach jedyną kolonię kormoranów w szerokiej okolicy. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
 ### Jedyny las, który zostanie
 
@@ -160,7 +164,7 @@ W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współ
 
 Wiadomość z gazety w Elblągu o szkole i kościele. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up)
 
-Baron potrafił być mniej wyrozumiały. W listopadzie 1890 roku na zebraniu wyborczym w Przechlewie groził aresztem rolnikowi, który nie chciał wyjść z sali. Opisuje to [kronika Konarzyn](https://adamzorib.github.io/konarzyny/#sala). [30](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89)
+### Koniec gminy ewangelickiej
 
 W 1892 roku zniesiono osobną gminę ewangelicką i włączono ją do Przechlewa. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39) Kiedy zniknął sam kościół, nie wiemy. Kościński pisał o nim jeszcze w 1909 roku. Na mapie ze zdjęć z 1921 roku już go nie ma. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095) [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
 
@@ -174,17 +178,19 @@ Po niecałych dwóch latach powiat zmienił zdanie. W kwietniu 1895 roku sejmi
 
 Od 1893 roku ludzie widywali w tej okolicy jelenie. Wcześniej najpewniej ich tu nie było. 18 sierpnia 1894 roku baron von der Goltz z Pakotulska ustrzelił dwunastaka, czyli jelenia, który ma na porożu dwanaście odnóg. Gazeta napisała, że to pierwszy taki przypadek. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
-### Goście z Sąpolna
+### Baron w powiecie i goście z Sąpolna
 
-Baron von der Goltz wiele znaczył w powiecie. W październiku 1893 roku sejmik powiatowy wybrał go do sejmu prowincji, razem z landratem Kerstenem i Koepkem z Przechlewa. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_244_246318) W 1898 roku kolejny raz mianowano go wójtem okręgu Przechlewo. [95](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=88)
+Baron von der Goltz wiele znaczył w powiecie. W listopadzie 1890 roku na zebraniu wyborczym w Przechlewie groził aresztem rolnikowi, który nie chciał wyjść z sali. Opisuje to [kronika Konarzyn](https://adamzorib.github.io/konarzyny/#sala). [30](https://www.digitale-sammlungen.de/de/view/bsb11503159?page=89) W październiku 1893 roku sejmik powiatowy wybrał go do sejmu prowincji, razem z landratem Kerstenem i Koepkem z Przechlewa. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_244_246318)
 
 26 kwietnia 1896 roku nadprezydent prowincji von Goßler oglądał [dom dla sierot w Sąpolnie](https://adamzorib.github.io/sapolno/). Byli z nim prezes rejencji von Horn i landrat Kersten. Po kawie w domu pastora panowie pojechali do Pakotulska. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651) Po co, gazeta nie napisała. Najpewniej w odwiedziny do barona.
+
+W 1898 roku kolejny raz mianowano barona wójtem okręgu Przechlewo. [95](https://www.digitale-sammlungen.de/de/view/bsb11861692?page=88)
 
 ![„Gestern besichtigte der Herr Oberpräsident”](assets/u_goscie1896.webp)
 
 Po polsku: wczoraj pan nadprezydent oglądał. Początek wiadomości o wizycie w Sąpolnie. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_100_257651)
 
-### Liczyli na pieniądze
+### Dwie urny
 
 W lutym 1897 roku robotnicy wozili piasek i trafili na grób obłożony kamieniami. Stały w nim dwie urny. Jedną rozbili, „bo mieli nadzieję znaleźć w niej pieniądze”. Drugą uratował rządca, który akurat nadszedł. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up) Tak zniknęło naczynie, które leżało w ziemi najpewniej ponad dwa tysiące lat. Muzeum w Gdańsku dostało od barona dwie duże urny z takiego samego grobu. [37](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=329) Czy jedna z nich to ta uratowana, nie wiadomo.
 
@@ -192,7 +198,7 @@ W lutym 1897 roku robotnicy wozili piasek i trafili na grób obłożony kamie
 
 Wiadomość z 21 lutego 1897 roku. Jedną urnę „robotnicy rozbili”, drugą „uratował” rządca. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
 
-### Oszczędności
+### Dwa pożary w 1897 roku
 
 29 kwietnia 1897 roku wieczorem piorun uderzył w stodołę barona. Spłonęło całe siano i słoma dla zwierząt. Budynek był ubezpieczony. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_102_264468/page/n1)
 
@@ -208,7 +214,7 @@ W grudniu 1898 roku J. Marunde z Pakotulska dał do berlińskiej gazety ogło
 
 ### Fałszywa wiadomość
 
-Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) Tym razem nie była to prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
+Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439) 17 sierpnia 1899 roku trzeci syn, zarządca w [Gockowie](https://adamzorib.github.io/gockowo/#wypadki), spadł z konia pod Czarnem. Gazeta w Toruniu napisała, że zginął na miejscu, a lekarz z Czarnego mógł już tylko stwierdzić śmierć. [39](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77463189) To nie była prawda. Osiem dni po tej wiadomości gazeta w Grudziądzu podała, że baron żyje. Noga uwięzła mu w strzemieniu i koń wlókł go po ziemi. Miał pękniętą czaszkę i złamane kolano, ale wracał do zdrowia. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 ![Sprostowanie](assets/upadek1899.webp)
 
@@ -228,17 +234,19 @@ Ogłoszenie z 4 czerwca 1905 roku. „Pagdanzig bei Prechlau” to Pakotulsko 
 
 Ponad dwadzieścia lat wcześniej ktoś z Pakotulska sam szukał takiej pracy. W październiku 1884 roku ogłosiła się przedszkolanka po egzaminie. Chciała zacząć od nowego roku. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3NZK56HW7635OADJOV2WWOTWJ7ZOWIZW?issuepage=8) Nazwiska nie podała, więc nie wiemy, kto to był.
 
-### Dwa razy drożej
+### Wynalazek z Pokrzywnicy
 
-Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Tak samo nazywali się dziedzice [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomysł Ottona Blocka z sąsiedniej Pokrzywnicy. Było to zabezpieczenie do zamknięcia butelki. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) Kim był Block, nie wiemy.
+
+### Pokrzywnica zmienia właścicieli
+
+Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Furbachowie byli też dziedzicami [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
 
 ![„Piąty właściciel”](assets/u_kopriwe1913.webp)
 
 Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
-Na tym się nie skończyło. W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Jesienią 1918 roku w Pokrzywnicy polował pan Wenke. W dziesięć dni zastrzelił dziewięć jeleni. Gazeta napisała o tym na początku listopada. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) Czy był nowym właścicielem, nie wiemy.
-
-W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomysł Ottona Blocka z Pokrzywnicy. Było to zabezpieczenie do zamknięcia butelki. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_306_165487/page/n5) Kim był Block, nie wiemy.
+W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Jesienią 1918 roku w Pokrzywnicy polował pan Wenke. W dziesięć dni zastrzelił dziewięć jeleni. Gazeta napisała o tym na początku listopada. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) Czy był nowym właścicielem, nie wiemy.
 
 ### Złote gody i wojna
 
@@ -246,11 +254,11 @@ W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomys�
 
 W 1913 roku wydano książkę ze spisem milionerów Prus Wschodnich i Zachodnich. Jest w niej także Albrecht von der Goltz z Pakotulska. Należał do „zwykłych milionerów”, czyli najniższej grupy: miał od jednego do dwóch milionów marek. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
-26 sierpnia 1916 roku wnuk baronostwa Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) Jego ojciec też zgłosił się na wojnę, choć miał 67 lat. Zmarł w służbie 28 kwietnia 1917 roku. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
-
 ![Lista milionerów](assets/milioner-1913.webp)
 
 Baron von der Goltz z Pakotulska w spisie z 1913 roku. Ktoś postawił przy nim krzyżyk ołówkiem. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
+
+26 sierpnia 1916 roku wnuk baronostwa Sigismund von Borcke, urodzony w Pakotulsku, zginął we Francji pod Thiepval. Miał dwadzieścia lat. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) Jego ojciec też zgłosił się na wojnę, choć miał 67 lat. Zmarł w służbie 28 kwietnia 1917 roku. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
 Stary baron umarł 1 grudnia 1916 roku, po długiej i ciężkiej chorobie. Miał osiemdziesiąt i pół roku. Żona napisała w nekrologu „Albert”, nie Albrecht. Pogrzeb wyznaczono na poniedziałek 4 grudnia, prosto z domu. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8) Albertine umarła na początku 1925 roku albo krótko przedtem. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQ5Z6QEZAJOLY3MGI6JNX6MXK4JAFK2K?issuepage=10)
 
@@ -258,15 +266,15 @@ Stary baron umarł 1 grudnia 1916 roku, po długiej i ciężkiej chorobie. Mia
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 22 wpisy z miejscem Pagdanzig w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Jagdanzig. To 16 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 2 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [88](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1916 roku: Johann Buchholz, Sigismund von Borcke. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Oto te nazwiska. Na listach z 1916 roku: Johann Buchholz i Sigismund von Borcke, wnuk barona. [88](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Ferdinand Ramelow trafił na listy trzy razy, zawsze jako ranny: w kwietniu 1916, w styczniu i w październiku 1917 roku. [88](https://doi.org/10.5281/zenodo.18330751) To najpewniej wciąż ten sam człowiek. Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Las pod ochroną
 
-### Jedenaścioro i szesnaścioro
+### Nowy dziedzic i szkoła
 
-W 1922 roku właścicielem był inny wnuk Goltzów, Joachim von Borcke. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up) Dwa lata wcześniej nauczyciel Raddatz z Pakotulska kierował kołem pszczelarzy z [Przechlewa](https://adamzorib.github.io/przechlewo/). [85](https://archive.org/details/mab-15/page/n72)
+W 1922 roku właścicielem był Joachim von Borcke, wnuk starego barona von der Goltza. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html) [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921) W 1925 roku nauczyciel Raddatz z Pakotulska kierował kołem pszczelarzy z [Przechlewa](https://adamzorib.github.io/przechlewo/). [85](https://archive.org/details/mab-15/page/n72) W 1927 roku do szkoły chodziło 27 dzieci: jedenaścioro ewangelików i szesnaścioro katolików. Uczył je jeden nauczyciel w jednej klasie. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
 ### Do 150 marek za strzał
 
@@ -286,7 +294,7 @@ W maju 1934 roku gazeta urzędowa podała, że Borcke został zastępcą przew
 
 Po pierwszej wojnie granica z Polską biegła niedaleko. Wzdłuż niej ciągnął się pas, w którym obowiązywały osobne przepisy celne. W lipcu 1930 roku urzędowa gazeta opisała jego skraj. Szedł drogą z [Bielska](https://adamzorib.github.io/bielsko/#granica1930) przez Pakotulsko do szosy z [Rzeczenicy](https://adamzorib.github.io/rzeczenica/) do Przechlewa. Wieś leżała w pasie, tuż przy linii. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LNGR32QBPGQ73AMI4W4P2YDE5CR6CN2Q?issuepage=1)
 
-### Tysiąc kilometrów
+### Kormorany z obrączkami
 
 W maju 1933 roku człowiek o nazwisku Stadie zakładał w Pakotulsku kormoranom obrączki z numerami stacji ptaków w Rossitten na Mierzei Kurońskiej. Ptak numer 32299 dostał swoją 28 maja. Trzy miesiące później znaleziono go tysiąc kilometrów stąd, w mieście, które dziś nazywa się Zrenjanin i leży w Serbii. Numer 38739 dotarł w te same strony. Znaleziono go tydzień przed Bożym Narodzeniem. [68](https://archive.org/details/aquila5158194451magy/page/n365)
 
@@ -298,11 +306,13 @@ W 1936 roku polskie pismo łowieckie podało pogłoskę, że dziedzic zabiera 
 
 18 sierpnia 1939 roku gazeta z Hamburga napisała, że największa i najlepiej chroniona kolonia kormoranów w Niemczech jest chyba w Pakotulsku. Na bukach wysokich jak domy było około stu gniazd i dwieście dorosłych ptaków. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UXWPARPNAPJOU743UJQJMC4GAFO4MACK?issuepage=4)
 
-O latach wojny w Pakotulsku wiemy tylko jedno. 27 lutego 1945 roku wieś zajęła radziecka 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
+### Wojsko radzieckie we wsi
+
+27 lutego 1945 roku wieś zajęła radziecka 19. armia. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) To jedyna wiadomość z lat wojny w Pakotulsku. Żadnej relacji nie znaleźliśmy. Nie wiemy też, co stało się z ostatnim dziedzicem.
 
 ## Od 1945 · PGR, dęby i restauracja „Pod Kormoranem”
 
-### Zgubiony dowód
+### Polska nazwa i PGR
 
 Po wojnie wróciła polska nazwa. Urzędowy dziennik z kwietnia 1947 roku podał: Pagdanzig to Pakotulsko. W marcu 1948 roku powtórzył to drugi wykaz. [52](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) [53](https://polona.pl/preview/b2011644-899b-4672-8404-26c094676d2f) Z majątku zrobiono [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr). W grudniu 1950 roku dyrekcja zespołu PGR ogłosiła, że zgubiła dowód rejestracyjny ciężarówki marki Chevrolet. Wieś nazwała po dawnemu, „Pakotolsk”. [54](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
@@ -316,9 +326,9 @@ W sierpniu 1953 roku płynął Brdą z przyjaciółmi ksiądz Karol Wojtyła,
 
 Gminny folder, wydany najwcześniej w 2006 roku, wymienia w Pakotulsku już trzy dęby, które są pomnikami przyrody. Jest też wielki głaz. Ma w obwodzie około sześciu metrów. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf)
 
-### Czy to Francuzi zjedli kormorany?
+### Rezerwat kormoranów
 
-W marcu 1956 roku minister leśnictwa zrobił z lasu rezerwat. Miał chronić „największą na terenie kraju kolonię kormoranów”. Od marca do końca lipca wolno było wejść tylko w wyznaczone miejsca. [72](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf) Rezerwat nazwano „Osiedle Kormoranów”. Miał 22,3 hektara i leżał na południe od wsi, w stronę Zawady. Gazeta pisała, że to największy taki rezerwat w Polsce. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
+W marcu 1956 roku minister leśnictwa zrobił z lasu rezerwat. Miał chronić „największą na terenie kraju kolonię kormoranów”. Od marca do końca lipca wolno było wejść tylko w wyznaczone miejsca. [72](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf) Rezerwat nazwano „Osiedle Kormoranów”. Miał 22,3 hektara i leżał na południe od wsi, w stronę Zawady. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
 „Gdzie są kormorany? Nawet mały człuchowianin odpowie wam, że w Pakotolsku”, pisała gazeta w sierpniu 1967 roku. „Gdy jednak spytacie go, którędy się tam jedzie i jak się tam w ogóle dostać, zwiesi bezradnie ręce”. Drogowskazy były malutkie i pokazywały zły kierunek. Do lasu prowadziła marna polna droga. Na miejscu stały tylko tablice z zakazem wstępu. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66709)
 
@@ -326,7 +336,7 @@ W 1968 roku naliczono ponad trzysta gniazd, a rok później tylko 250. Ludzie
 
 Na 28 maja 1972 roku poczta w Człuchowie przygotowała specjalny datownik z rysunkiem kormorana i napisem „Rezerwat Kormoranów Pakotulsko”. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804) W Człuchowie stanęła też fontanna z kormoranami. Gazeta pisała, że nawiązuje do rezerwatu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3747)
 
-### Dwa tysiące trzysta trzydzieści godzin
+### Praca i zawody w PGR
 
 We wrześniu 1968 roku traktorzysta z PGR w Pakotulsku był trzeci w wojewódzkim konkursie orki. Startowało dwudziestu siedmiu traktorzystów. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711) Na 29 czerwca 1969 roku zapowiedziano w Pakotulsku powiatową spartakiadę pracowników rolnych. Miały być lekka atletyka, siatkówka, piłka nożna, kolarstwo, podnoszenie ciężarów i zlot motorowy. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69811) Jak wypadła, nie wiemy.
 
@@ -334,9 +344,9 @@ W żniwa i przy ziemniakach pracowały w PGR-ach także rodziny pracowników,
 
 Przyjeżdżali tu też harcerze. W sierpniu 1973 roku nauczycielka z Poznania opowiedziała gazecie, że kilka lat wcześniej spędziła w Pakotulsku wakacje na obozie. Wróciła i uznała, że wieś zmieniła się na korzyść. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73069)
 
-### Dlaczego odleciały
+### Dlaczego kormorany odleciały
 
-We wrześniu 1972 roku gazeta pisała o pięciuset gniazdach. Dodała, że wiszą w koronach „obumierających buków”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Odchody tylu ptaków są żrące i niszczyły las. Kormorany same zniszczyły sobie dom. W 1984 roku nie było już ani jednego. Czaple zostały do końca lat osiemdziesiątych. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
+We wrześniu 1972 roku gazeta pisała o pięciuset gniazdach. Dodała, że wiszą w koronach „obumierających buków”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Odchody tylu ptaków są żrące i niszczyły las. W 1984 roku nie było już ani jednego. Czaple zostały do końca lat osiemdziesiątych. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
 
 W 2007 roku kormorany gnieździły się na wyspie jeziora Rychnowskiego. [77](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) Czy to potomkowie ptaków z Pakotulska, nie wiemy. Rezerwat nadal nazywa się „Osiedle Kormoranów”. Chroni dziś stary las bukowy, ponad dwadzieścia hektarów. [76](http://www.czarne-czluchowskie.szczecinek.lasy.gov.pl/rezerwaty-przyrody)
 
@@ -346,7 +356,7 @@ W 1972 roku do Pakotulska wprowadził się z żoną Kazimierz Burgat. Prowadz
 
 W 2005 roku prezydent dał mu Złoty Krzyż Zasługi. Reporterowi Burgat powiedział, że po wojnie nie zapisał się do żadnej partii. „Nie byłem nawet w ORMO”, żartował. „Miałem swoją wizję życia, której jestem wierny do dzisiaj”. [78](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81945)
 
-### Na sali i za salą
+### Kierownik Józef Bogusz
 
 W lutym 1985 roku w Przechlewie zebrała się partia. Głos zabrał Józef Bogusz, kierownik zakładu rolnego w Pakotulsku. Wspominał zebrania z czasów studiów: „Nie było tego, że co innego mówi się na sali, co innego za salą. A czy tak jest teraz?”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3320) Gazeta nazwała to głosem ostrym, ale potrzebnym.
 
@@ -354,13 +364,13 @@ Bogusz urodził się w Poznaniu. Po studiach trafił do PGR w Przechlewie, do 
 
 Do Jałtuszewskiego nadal zwracał się „szefie”. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469) W maju 1989 roku gazeta wydrukowała listę kandydatów na posłów. Bogusz i jego dawny szef ubiegali się o ten sam mandat, przeznaczony dla partii. Kandydatów było pięciu. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3993)
 
-### Teatrzyk i cukierki
+### Festyn i zlot
 
 W maju 1985 roku, po pierwszomajowym pochodzie w Przechlewie, młodzieżowa organizacja ZSMP zaprosiła całą gminę na festyn do zakładu rolnego w Pakotulsku. Sprzedawano starocie, książki i sprzęt sportowy. Dzieci prowadziły teatrzyki lalkowe. Najlepsi w zawodach dostali nagrody, a dzieci cukierki. Zbierano też pieniądze na światowy festiwal młodzieży w Moskwie. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
 
 Na 2 marca 1986 roku zapowiedziano w Pakotulsku metę pieszego zlotu. Drużyny miały przyjść dziewięcioma trasami. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3571) Ile ich przyszło, nie wiemy.
 
-### Kamień w pokrzywach
+### Wielka purchawka
 
 W sobotę 5 sierpnia 2000 roku siedemnastolatek z Pakotulska pojechał z bratem na wycieczkę rowerową. W pokrzywach zobaczyli coś dużego i białego. „Początkowo myślałem, że to kamień”, opowiadał gazecie. Była to purchawka. Ważyła ponad osiem kilogramów. [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59875)
 
@@ -370,7 +380,7 @@ Tego samego dnia inny mieszkaniec wsi znalazł prawdziwka. Gazeta podała, że w
 
 Wiosną 2002 roku władze gminy pojechały na zebrania do dziewięciu wsi. W Pakotulsku mówiono przede wszystkim o jednym. „Martwi nas brak pracy. Ludzie nie wiedzą, co mają ze sobą zrobić”, powiedziała mieszkanka. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
-### Ani jednej wygranej konkurencji
+### Pierwsze miejsce w turnieju wsi
 
 We wrześniu 2005 roku dwanaście sołectw walczyło w Przechlewie w turnieju wsi. Zbierano na czas ziemniaki i sprawdzano, kto najwolniej pojedzie rowerem. Pakotulsko nie wygrało ani jednej konkurencji. W każdej było jednak w czołówce i zajęło pierwsze miejsce. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
 
@@ -382,11 +392,13 @@ Jesienią 2008 roku hodowca bydła z Pakotulska odstraszał dziki i jelenie a
 
 Huk słychać było aż w [Przechlewie](https://adamzorib.github.io/przechlewo/). Ludzie z ulicy Młyńskiej skarżyli się, że nie mogą spać, a psy ze strachu ujadają do późna. Jeden zapowiadał skargę do wójta. Myśliwy z czterdziestoletnim stażem mówił, że zniknęły dzikie kaczki. Jego zdaniem kilkanaście lat wcześniej podobny huk wypłoszył stąd kormorany. W rezerwacie nie było ich jednak już w 1984 roku. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w) Łowczy ze Słupska był innego zdania. Widział stado żurawi, które po takim wystrzale „ani drgnęło”. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581) Kto miał rację, nie wiemy.
 
-### Dziś
+### Stare cmentarze i dziś
 
-W 2021 roku w Pakotulsku mieszkało 150 osób. [62](https://pl.wikipedia.org/wiki/Pakotulsko) Po cmentarzu ewangelickim zostało w 1993 roku kilkanaście drzew, konwalie i ślad dwóch mogił. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
+Po cmentarzu ewangelickim zostało w 1993 roku kilkanaście drzew, konwalie i ślad dwóch mogił. [22](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko-cmentarz.html)
 
-W 2001 roku gazeta pisała o dwóch przedwojennych cmentarzach w Pakotulsku. Metalowe krzyże trafiły na złom, a ziemia pod nagrobkami była rozkopana. „Przecież tam nie ma żadnych skarbów”, mówił nadleśniczy Ireneusz Jażdżewski. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581) Sto cztery lata wcześniej robotnicy też szukali pieniędzy i rozbili starą urnę. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_045_264024/page/n1/mode/1up)
+W 2001 roku gazeta pisała o dwóch przedwojennych cmentarzach w Pakotulsku. Metalowe krzyże trafiły na złom, a ziemia pod nagrobkami była rozkopana. „Przecież tam nie ma żadnych skarbów”, mówił nadleśniczy Ireneusz Jażdżewski. [79](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67581)
+
+W 2021 roku w Pakotulsku mieszkało 150 osób. [62](https://pl.wikipedia.org/wiki/Pakotulsko)
 
 ## Kalendarium
 
@@ -407,6 +419,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 VI 1694** — Żona Matza Donnera skazana za czary na śmierć w ogniu. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
 
 **1722** — Major Grabowski kupuje dobra za 14 300 złotych. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
+
+**1772** — Przychodzą Prusacy. Wieś należy do Dembińskiego. [10](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138)
+
+**około 1785** — Dobra kupuje Jan Daniel Höpfner, kupiec z Darłowa. [3](https://polona.pl/preview/7f850bbd-f7d3-4419-923e-32bd6b85e095)
 
 **1788** — Nabożeństwa w dworskim browarze. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
@@ -436,13 +452,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1892** — Koniec osobnej gminy ewangelickiej. [33](https://www.digitale-sammlungen.de/de/view/bsb11575918?page=39)
 
-**Lato 1893** — W lesie zabito 70 czapli i 25 kormoranów. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_180_246249)
-
 **VIII 1893** — Przygotowania do budowy szosy do Białego Boru. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_188_246258)
 
 **13 X 1893** — Baron von der Goltz wybrany do sejmu prowincji. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_244_246318)
-
-**18 VIII 1894** — Baron von der Goltz strzela jelenia dwunastaka. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_195_247447/page/n4)
 
 **IV 1895** — Powiat rezygnuje z szosy z Pakotulska do Koczały. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_092_257322)
 
@@ -456,17 +468,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 XI 1897** — W pożarze ginie stara kobieta. [38](https://archive.org/details/kpbc.umk.pl.KM_01427_1897_284_160232/page/n1/mode/1up)
 
-**XII 1898** — J. Marunde chce zamienić wypchaną kaczkę na kanarka. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7WIF2XN6ZMIKXNQ76V3PKHUV5ESZTGW7?issuepage=11)
-
 **30 VIII 1899** — Gazeta prostuje: młody baron żyje. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_203_259448/page/n4/mode/1up)
 
 **1903** — Majątek ma 1169 hektarów i 459 owiec. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
 **II 1905** — Gazeta chwali dziedzica za ochronę kormoranów. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
-**VI 1905** — Baronowa szuka nauczycielki dla wnuczki. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10)
-
 **26 III 1912** — Złote gody baronostwa. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_076_166561)
+
+**V 1912** — Gazeta: kormorany gnieżdżą się w Niemczech już tylko tutaj. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610)
 
 **1913** — Albrecht von der Goltz w spisie milionerów. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
@@ -477,6 +487,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **26 VIII 1916** — Sigismund von Borcke ginie pod Thiepval. [47](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921)
 
 **1 XII 1916** — Umiera stary baron von der Goltz. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QC2USXT4MGMJS2OMIK6CS36KSQBBGVYH?issuepage=8)
+
+**1922** — Właścicielem jest Joachim von Borcke, wnuk barona. [21](https://poewangelicku.pl/przewodnik/dziedzictwo/pakotulsko.html)
 
 **1 V 1927** — Szkoła ma 27 dzieci i jednego nauczyciela. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n82/mode/1up)
 
@@ -498,7 +510,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **28 IV 1947** — Urzędowy dziennik: Pagdanzig to Pakotulsko. [52](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
 
-**XII 1950** — Dyrekcja PGR ogłasza, że zgubiła dowód rejestracyjny ciężarówki. [54](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
+**XII 1950** — Najstarszy znany nam ślad zespołu PGR w Pakotulsku. [54](https://polona.pl/preview/9cb37759-99b2-4c83-99e5-9b3a4ac0525a)
 
 **25 VIII 1953** — Według strony internetowej odpoczywają tu kajakarze, wśród nich ksiądz Karol Wojtyła. [108](https://przyjaciele.koszalin.pl/galerie/k-wojtyla/kskwojtyla-i-kajaki/)
 
@@ -506,11 +518,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 III 1956** — Las z kormoranami zostaje rezerwatem. [72](https://eli.gov.pl/eli/MP/1956/407/ogl/pol/pdf)
 
-**IX 1968** — Traktorzysta z Pakotulska trzeci w wojewódzkim konkursie orki. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/68711)
-
 **1969** — W rezerwacie jest 250 gniazd kormoranów. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69807)
-
-**29 VI 1969** — Na ten dzień zapowiedziano spartakiadę w PGR. [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69811)
 
 **I 1970** — Nagroda za 2330 godzin pracy w PGR. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
@@ -522,13 +530,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1985** — Festyn dla całej gminy w zakładzie rolnym. [112](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3390)
 
-**X 1986** — Józef Bogusz przyjeżdża do Biesowic jako nowy dyrektor PGR. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3469)
-
 **wiosna 2002** — Zebranie we wsi: „martwi nas brak pracy”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67397)
 
 **IX 2005** — Pakotulsko wygrywa gminny turniej wsi. [115](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81958)
-
-**X 2008** — Gazeta o armatce, która odstrasza dziki. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82581)
 
 ## Liczby, nazwy, osoby
 
