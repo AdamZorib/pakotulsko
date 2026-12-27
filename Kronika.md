@@ -150,13 +150,17 @@ Kormorany jednak przetrwały, choć jeszcze w 1904 roku w Prusach Zachodnich 
 
 Dziedzica Pakotulska chwalono wcześniej. W lutym 1905 roku berlińska gazeta stawiała go za wzór. Zachował w swoich lasach jedyną kolonię kormoranów w szerokiej okolicy. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QEPTJT2G5DTDHD2VF3U2GH7YBQJZWOC4?issuepage=5)
 
+### Głosowanie w mieszkaniu
+
+2 grudnia 1890 roku wybierano posła do parlamentu w Berlinie. W okręgu numer 33 głosowano w Pakotulsku, w mieszkaniu przewodniczącego komisji. Ksiądz Welnitz z [Przechlewa](https://adamzorib.github.io/przechlewo/) i inni napisali skargę. Ich kandydat przegrał. Według nich lokal powinien być w szkole w Eisenhammer, czyli w dzisiejszych Rudnikach. Komisja parlamentu też zauważyła, że głosowano na samym skraju okręgu. Zaproponowała jednak uznać wybór za ważny, bo zwycięzca miał o 2660 głosów więcej. [129](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) Jak zdecydował cały parlament, nie wiemy. Więcej o tej skardze pisze [kronika Rudnik](https://adamzorib.github.io/rudniki/#wybory1890).
+
 ### Jedyny las, który zostanie
 
 W styczniu 1891 roku gazeta pisała, że w powiecie człuchowskim znikają prywatne lasy. Tartaki parowe pracowały pełną siłą. W Nowej Brdzie nie było już czego ciąć. Tylko jeden prywatny las miał zostać dla następnych pokoleń: ten w Pakotulsku. Tu po wycięciu drzew od razu sadzono nowe. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
 
 ### Szkoła w kościele
 
-Do 1891 roku dzieci chodziły do szkoły w [Rudnikach](https://adamzorib.github.io/rudniki/). W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
+Do 1891 roku dzieci chodziły do szkoły w Rudnikach. W tym okręgu szkolnym droga miała nawet siedem kilometrów. Od kwietnia Pakotulsko miało mieć własną szkołę. Zanim stanie budynek, lekcje miały być w ewangelickim kościele. [31](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_053_245466/page/n1/mode/1up) A kościół też był w złym stanie. Rok wcześniej pisano, że jest bliski ruiny. [12](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34892_300.232454812)
 
 W czerwcu gazeta pochwaliła okolicę za „piękny przykład rozumnego współżycia wyznań”. W Pakotulsku nauczyciel z sąsiedztwa uczył katolickie dzieci religii w kościele ewangelickim. W Przechlewie ewangelicy modlili się w klasie szkoły katolickiej. [32](https://archive.org/details/dlibra.bibliotekaelblaska.pl.126.11504262/page/n1/mode/1up) W wykazie z listopada 1900 roku Pakotulsko ma już własną szkołę, ewangelicką, z jedną posadą nauczyciela. [89](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
@@ -344,6 +348,10 @@ W żniwa i przy ziemniakach pracowały w PGR-ach także rodziny pracowników,
 
 Przyjeżdżali tu też harcerze. W sierpniu 1973 roku nauczycielka z Poznania opowiedziała gazecie, że kilka lat wcześniej spędziła w Pakotulsku wakacje na obozie. Wróciła i uznała, że wieś zmieniła się na korzyść. [111](https://bibliotekacyfrowa.eu/dlibra/publication/edition/73069)
 
+### Koniec szkoły
+
+W 1974 roku szkoła w [Przechlewie](https://adamzorib.github.io/przechlewo/#szkola1974) dostała nowego dyrektora. Było w niej ciasno, bo zamknięto szkoły w pięciu wsiach: w Lisewie, Pakotulsku, Nowej Brdzie, Przechlewku i Rudnikach. Tak opisała to gazeta w 2008 roku. [130](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) W którym roku zamknięto szkołę w Pakotulsku, nie wiemy.
+
 ### Dlaczego kormorany odleciały
 
 We wrześniu 1972 roku gazeta pisała o pięciuset gniazdach. Dodała, że wiszą w koronach „obumierających buków”. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71986) Odchody tylu ptaków są żrące i niszczyły las. W 1984 roku nie było już ani jednego. Czaple zostały do końca lat osiemdziesiątych. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
@@ -445,6 +453,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 VI 1889** — Dworski byk zabija pasterza Flehmera. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
 **22 VI 1890** — Polowanie: około 70 czapli i 30 kormoranów. [29](https://archive.org/details/dlibra.bibliotekaelblaska.pl.148.9174973)
+
+**2 XII 1890** — Głosowanie w mieszkaniu przewodniczącego komisji. Ksiądz z Przechlewa i inni składają potem skargę. [129](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898)
 
 **I 1891** — Gazeta: tylko las w Pakotulsku zostanie dla następnych pokoleń. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_019_245430/page/n1)
 
@@ -1078,6 +1088,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [„Die Presse”, Toruń, nr 260, listopad 1918](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) · DE  
    Wiadomość z Człuchowa z 2 listopada: „Großes Jagdglück”. — Odczyt ze skanu · XII 2026
+
+129. [Reichstag, 8. kadencja, I sesja 1890/91, druki nr 374 i 481: sprawozdania o wyborze posła von Helldorffa, Berlin, 14 III i 6 V 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=898) · DE  
+   Obraz 900: okręg wyborczy nr 33, „die Wohnung des Wahlvorstehers zu Pagdanzig”. Obraz 898: ocena i wniosek komisji, przewaga 2660 głosów. — Odczyt ze skanu · XII 2026
+
+130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
+   S. 12: „Wueską z nartami krzewił oświatę”, zamknięte szkoły w Lisewie, Pakotulsku, Nowej Brdzie, Przechlewku i Rudnikach. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
