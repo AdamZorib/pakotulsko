@@ -52,7 +52,7 @@ W 1694 roku siedmiu świadków oskarżyło żonę Matza Donnera. Miała szkodz
 
 Próba wypadła źle. Potem były tortury. Dopiero one, jak pisze stare streszczenie, „wymusiły w końcu jej zeznanie”. Przyznała się do wszystkiego. Raz w roku bywała na Blocksbergu koło Pakotulska, górze czarownic. Miała osiem złych duchów, a trzy z nich sprzedała. Jeden wyglądał zwykle jak żuk gnojowy. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
 
-9 czerwca 1694 roku skazano ją na śmierć w ogniu. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Imię znamy z tytułu innej publikacji, która pisze o „Nollen-Christe, żonie Matza Dummerna”. [9](https://www.digitale-sammlungen.de/de/view/bsb11803587?page=48) Akta leżały w kościele w Czarnem. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Gdzie był Blocksberg, dziś nie wiadomo.
+9 czerwca 1694 roku skazano ją na śmierć w ogniu. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Imię znamy z tytułu innej publikacji, która pisze o „Nollen-Christe, żonie Matza Dummerna”. [9](https://www.digitale-sammlungen.de/de/view/bsb11803587?page=48) Akta leżały w kościele w Czarnem. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Gdzie był Blocksberg, dziś nie wiadomo. W 1623 roku inna kobieta mówiła, że leży [„w stronę Hansfelde”](https://adamzorib.github.io/nadziejewo/#czary1623), czyli Nadziejewa.
 
 ![„Zum Feuertode verurtheilt”](assets/czary1694.webp)
 
@@ -228,6 +228,8 @@ Dwaj synowie barona, Konrad i Ernst, już nie żyli. [26](https://archive.org/d
 
 Książka adresowa z 1903 roku podaje, co było w majątku. Miał 1169 hektarów. Pola i ogrody zajmowały 545 hektarów, las 499, jeziora i inne wody 73, a łąki 37. Było tu 46 koni, 162 sztuki bydła, w tym 94 krowy, a do tego 459 owiec i 31 świń. Na pocztę do Przechlewa było trzy i pół kilometra. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n179/mode/1up)
 
+Przewodnik gminy Przechlewo z 2014 roku pisze, że przed wojną był to największy majątek w powiecie człuchowskim i że miał 1445 hektarów. [132](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/17_szlaki_rowerowe.pdf) To o 276 hektarów więcej niż w 1903 roku. Skąd ta różnica, nie wiemy.
+
 ### Nauczycielka dla wnuczki
 
 W czerwcu 1905 roku baronowa von der Goltz szukała przez berlińską gazetę nauczycielki domowej dla dwunastoletniej wnuczki. Miała to być ewangeliczka, po egzaminie i muzykalna. Praca czekała od 1 sierpnia. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3W7YJZI4UGSQGYKYSS2TUAYE5I5AWV2K?issuepage=10)
@@ -244,13 +246,13 @@ W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomys�
 
 ### Pokrzywnica zmienia właścicieli
 
-Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. W kwietniu 1889 roku gazeta podała, że kupił go Tschirner z Gdańska za 126 000 marek. Majątek miał około 1000 mórg, czyli 250 hektarów. Wcześniej należał do barona von der Goltza. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1) Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Furbachowie byli też dziedzicami [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. W kwietniu 1889 roku gazeta podała, że kupił go Tschirner z Gdańska za 126 000 marek. Majątek miał około 1000 mórg, czyli 250 hektarów. Wcześniej należał do barona von der Goltza. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1) Po Tschirnerze przez wiele lat miała ją rodzina Furbachów. Gazeta z Torunia napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1912 roku gazeta z Berlina podała, że Busse sprzedał ją Bethkemu za 305 000 marek. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEUQKRID452FVTVTMWN2U724CVH3M2DF?issuepage=18) Rok później Bethke oddał ją rolnikowi Wenkemu z Bremy, już za 395 000 marek. [134](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWWSWTGHQS26TDFT5QAYOXWMPASEFZ4C?issuepage=10) Był to piąty właściciel w sześć lat. Gazeta z Torunia dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Furbachowie byli też dziedzicami [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
 
 ![„Piąty właściciel”](assets/u_kopriwe1913.webp)
 
 Wiadomość z Przechlewa z 18 grudnia 1913 roku. W trzecim wierszu w słowie Kopriwe zatarła się litera „i”. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
 
-W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Jesienią 1918 roku w Pokrzywnicy polował pan Wenke. W dziesięć dni zastrzelił dziewięć jeleni. Gazeta napisała o tym na początku listopada. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) Czy był nowym właścicielem, nie wiemy.
+W grudniu 1917 roku gazeta znowu wymieniła Pokrzywnicę wśród majątków, które przeszły w inne ręce. Obok niej są też pobliskie Lisewo i Zawada. Gazeta pisała, że w całym [powiecie](https://adamzorib.github.io/czluchow/#majatki1917) majątki bez przerwy zmieniają właścicieli, a ceny rosną. [127](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285/page/n1) Jesienią 1918 roku w Pokrzywnicy polował pan Wenke. W dziesięć dni zastrzelił dziewięć jeleni. Gazeta napisała o tym na początku listopada. [128](https://archive.org/details/kpbc.umk.pl.KM_01427_1918_II_260_170575/page/n1) To najpewniej ten sam Wenke, który kupił majątek w 1913 roku. Był tu także w 1917 roku. W maju szukał przez gazetę pomocnika do gospodarstwa, a we wrześniu sprzedawał sadzeniaki. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RS6TAPLFIGLRRACAHBSLWS76KZVK6A6?issuepage=4) [137](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTN6G6HSFYRHUTASZFUOSOF6PTTIFYCO?issuepage=13)
 
 ### Złote gody i wojna
 
@@ -328,7 +330,7 @@ W sierpniu 1953 roku płynął Brdą z przyjaciółmi ksiądz Karol Wojtyła,
 
 23 stycznia 1956 roku dwa dęby przy biurze PGR uznano za pomniki przyrody. Starszy miał około czterystu lat i pień o obwodzie 4,85 metra. [55](https://polona.pl/preview/32027b7a-2998-4ded-9dbc-82ba6872e552) Mógł więc rosnąć tu już wtedy, gdy hrabia Eberstein kupował „małe dobra”. Piętnaście lat później stał nadal, a do wsi prowadziła stara aleja bukowa. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71033)
 
-Gminny folder, wydany najwcześniej w 2006 roku, wymienia w Pakotulsku już trzy dęby, które są pomnikami przyrody. Jest też wielki głaz. Ma w obwodzie około sześciu metrów. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf)
+Gminny folder, wydany najwcześniej w 2006 roku, wymienia w Pakotulsku już trzy dęby, które są pomnikami przyrody. Jest też wielki głaz. Ma w obwodzie około sześciu metrów. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) Leży w lesie, w oddziale numer 237. [110](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/02_folder_informacyjnygminyprzechlewo.pdf) [133](https://czarne-czluchowskie.szczecinek.lasy.gov.pl/pomniki-przyrody) Za pomnik przyrody uznano go 4 grudnia 1978 roku. [133](https://czarne-czluchowskie.szczecinek.lasy.gov.pl/pomniki-przyrody)
 
 ### Rezerwat kormoranów
 
@@ -490,6 +492,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1912** — Gazeta: kormorany gnieżdżą się w Niemczech już tylko tutaj. [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_125_166610)
 
+**XII 1912** — Bethke kupuje Pokrzywnicę. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEUQKRID452FVTVTMWN2U724CVH3M2DF?issuepage=18)
+
 **1913** — Albrecht von der Goltz w spisie milionerów. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.CZ.78_300.23325695/page/n33)
 
 **XII 1913** — Pokrzywnica ma piątego właściciela w sześć lat. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5)
@@ -535,6 +539,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1970** — Nagroda za 2330 godzin pracy w PGR. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70188)
 
 **28 V 1972** — Datownik z kormoranem, zapowiedziany na poczcie w Człuchowie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71804)
+
+**4 XII 1978** — Głaz w lesie zostaje pomnikiem przyrody. [133](https://czarne-czluchowskie.szczecinek.lasy.gov.pl/pomniki-przyrody)
 
 **1984** — W rezerwacie nie ma już kormoranów. [75](https://pl.wikipedia.org/wiki/Osiedle_Kormoran%C3%B3w)
 
@@ -1100,6 +1106,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 131. [„Thorner Presse”, Toruń, nr 97, kwiecień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1) · DE  
    Wiadomość z Człuchowa z 23 kwietnia: sprzedaż majątku Kopriewe. — Odczyt ze skanu · XII 2026
 
+132. [Przewodnik pieszo-rowerowy, Urząd Gminy Przechlewo, 2014](https://przechlewo.pl/pliki/przechlewo/pliki/inne/publikacje/17_szlaki_rowerowe.pdf) · PL  
+   Pakotulsko jako największy majątek w powiecie człuchowskim przed wojną, 1445 hektarów. — Opracowanie wtórne · odczyt XII 2026
+
+133. [Nadleśnictwo Czarne Człuchowskie, pomniki przyrody](https://czarne-czluchowskie.szczecinek.lasy.gov.pl/pomniki-przyrody) · PL  
+   Głaz narzutowy w leśnictwie Pakotulsko, orzeczenie z 4 grudnia 1978 roku. — Strona internetowa · XII 2026
+
+134. [„Deutsche Tageszeitung”, Berlin, 18 XII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/QWWSWTGHQS26TDFT5QAYOXWMPASEFZ4C?issuepage=10) · DE  
+   S. 10: Bethke sprzedał Kopriewe za 395 000 marek rolnikowi Wenkemu z Bremy. — Odczyt ze skanu · XII 2026
+
+135. [„Berliner Tageblatt”, 6 XII 1912, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/SEUQKRID452FVTVTMWN2U724CVH3M2DF?issuepage=18) · DE  
+   S. 18: Busse sprzedał Kopriewe Bethkemu za 305 000 marek. — Odczyt ze skanu · XII 2026
+
+136. [„Deutsche Tageszeitung”, Berlin, 23 V 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6RS6TAPLFIGLRRACAHBSLWS76KZVK6A6?issuepage=4) · DE  
+   S. 4: Wenke z Kopriewe szuka pomocnika do gospodarstwa. — Odczyt ze skanu · XII 2026
+
+137. [„Deutsche Tageszeitung”, Berlin, 29 IX 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RTN6G6HSFYRHUTASZFUOSOF6PTTIFYCO?issuepage=13) · DE  
+   S. 13: W. H. Wenke z Kopriewe sprzedaje sadzeniaki. — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O roku 1945 mamy tylko jedną datę, a o pierwszych osadnikach nie znaleźliśmy żadnego źródła. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O roku 1945 mamy tylko jedną datę, a o pierwszych osadnikach nie znaleźliśmy żadnego źródła. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Pakotulska, w: Ziemia Czarne, https://adamzorib.github.io/pakotulsko/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
