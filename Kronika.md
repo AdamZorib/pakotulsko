@@ -48,7 +48,7 @@ W 1648 roku podatek płacił stąd „Graff”. [3](https://polona.pl/preview/
 
 ### Próba wody
 
-W 1694 roku siedmiu świadków oskarżyło żonę Matza Donnera. Miała szkodzić czarami ludziom i bydłu. Kobieta sama zażądała próby wody. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Wierzono, że woda czarownicy nie przyjmie. Kto pływał, był winny. Może liczyła na to, że próba ją oczyści.
+W 1694 roku siedmiu świadków oskarżyło żonę Matza Donnera. Miała szkodzić czarami ludziom i bydłu. Sprawę prowadził [sąd z Czarnego](https://adamzorib.github.io/czarne/miasto/#czary). Kobieta sama zażądała próby wody. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127) Wierzono, że woda czarownicy nie przyjmie. Kto pływał, był winny. Może liczyła na to, że próba ją oczyści.
 
 Próba wypadła źle. Potem były tortury. Dopiero one, jak pisze stare streszczenie, „wymusiły w końcu jej zeznanie”. Przyznała się do wszystkiego. Raz w roku bywała na Blocksbergu koło Pakotulska, górze czarownic. Miała osiem złych duchów, a trzy z nich sprzedała. Jeden wyglądał zwykle jak żuk gnojowy. [8](https://www.digitale-sammlungen.de/de/view/bsb10013905?page=127)
 
