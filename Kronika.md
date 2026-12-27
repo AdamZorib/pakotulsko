@@ -244,7 +244,7 @@ W grudniu 1910 roku gazeta podała, że urząd patentowy zarejestrował pomys�
 
 ### Pokrzywnica zmienia właścicieli
 
-Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Furbachowie byli też dziedzicami [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
+Na początku XX wieku sąsiednia Pokrzywnica, po niemiecku Kopriewe, była osobnym majątkiem. W kwietniu 1889 roku gazeta podała, że kupił go Tschirner z Gdańska za 126 000 marek. Majątek miał około 1000 mórg, czyli 250 hektarów. Wcześniej należał do barona von der Goltza. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1) Przez wiele lat należała do rodziny Furbachów. Gazeta napisała „Fuhrbach”, ale w dzienniku urzędowym z 1900 roku właściciel nazywa się Furbach. [86](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=484) Około 1907 roku, po śmierci Furbacha, sprzedano ją za 195 000 marek. Potem szła z rąk do rąk. W grudniu 1913 roku gazeta podała, że kupił ją ktoś z Bremy, już za 395 000 marek. Był to piąty właściciel w sześć lat. Gazeta dziwiła się tej cenie, bo ziemia była tam słaba. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_298_168543/page/n5) Furbachowie byli też dziedzicami [Stołczna](https://adamzorib.github.io/stolczno/#furbach). Czy to ta sama rodzina, nie wiemy.
 
 ![„Piąty właściciel”](assets/u_kopriwe1913.webp)
 
@@ -449,6 +449,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 VII 1888** — Ludzie niszczą gniazda czapli. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GGIY47CJO57BZQSLYAZQS24NI43E6VTQ?issuepage=5)
 
 **XI 1888** — Konrad von der Goltz ginie w wyścigu konnym. [25](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205325)
+
+**IV 1889** — Tschirner z Gdańska kupuje Pokrzywnicę. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1)
 
 **9 VI 1889** — Dworski byk zabija pasterza Flehmera. [27](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_135_154336/page/n2/mode/1up)
 
@@ -1094,6 +1096,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 III 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82498) · PL  
    S. 12: „Wueską z nartami krzewił oświatę”, zamknięte szkoły w Lisewie, Pakotulsku, Nowej Brdzie, Przechlewku i Rudnikach. — Odczyt ze skanu · XII 2026
+
+131. [„Thorner Presse”, Toruń, nr 97, kwiecień 1889](https://archive.org/details/kpbc.umk.pl.KM_01427_1889_097_154237/page/n1) · DE  
+   Wiadomość z Człuchowa z 23 kwietnia: sprzedaż majątku Kopriewe. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
